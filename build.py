@@ -2,7 +2,7 @@ import urllib.request
 import xml.etree.ElementTree as ET
 import json
 import re
-from datetime import datetime
+from datetime import datetime, timezone
 import os
 import sys
 
@@ -236,11 +236,59 @@ def sort_key(a):
         pass
     return 0.0
 
+# ===== Yahoo!ニュース アクセスランキング =====
+YAHOO_RANKING_URL = "https://news.yahoo.co.jp/ranking/access/news"
+
+def fetch_yahoo_ranking():
+    """ランキングページに埋め込まれた __PRELOADED_STATE__ からTOP40を取得"""
+    req = urllib.request.Request(
+        YAHOO_RANKING_URL,
+        headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=15) as response:
+            html = response.read().decode("utf-8", errors="replace")
+        m = re.search(r'window\.__PRELOADED_STATE__\s*=\s*(\{.*?\})\s*</script>', html, re.S)
+        if not m:
+            raise ValueError("PRELOADED_STATE not found")
+        state = json.loads(m.group(1))
+        ranking = []
+        for x in state.get("rankingFeed", {}).get("list", []):
+            if not x.get("headline") or not x.get("newsLink"):
+                continue
+            ranking.append({
+                "rank": x.get("rankingNumber"),
+                "title": x.get("headline"),
+                "media": x.get("mediaName", ""),
+                "link": x.get("newsLink"),
+                "thumbnail": (x.get("thumb") or {}).get("url", ""),
+                "date": f"{x.get('dateString', '')} {x.get('timeString', '')}".strip(),
+                "hasVideo": bool(x.get("hasVideo")),
+                "isPay": bool(x.get("isPay")),
+            })
+        print(f"[yahoo-ranking] OK: {len(ranking)} items")
+        return ranking
+    except Exception as e:
+        print(f"[yahoo-ranking] FAIL: {e}")
+        return None
+
+def load_previous_ranking():
+    """取得失敗時は前回のランキングを使い回す"""
+    try:
+        with open('articles.json', encoding='utf-8') as f:
+            return json.load(f).get("ranking", [])
+    except Exception:
+        return []
+
 def build():
     from concurrent.futures import ThreadPoolExecutor
     print("Fetching feeds...")
     with ThreadPoolExecutor(max_workers=10) as executor:
+        ranking_future = executor.submit(fetch_yahoo_ranking)
         results = list(executor.map(fetch_site, SITES))
+        ranking = ranking_future.result()
+    if ranking is None:
+        ranking = load_previous_ranking()
     
     articles = [a for site_articles in results for a in site_articles]
     articles.sort(key=sort_key, reverse=True)
@@ -248,7 +296,8 @@ def build():
     data = {
         "ok": True,
         "articles": articles,
-        "updatedAt": datetime.now().isoformat(),
+        "ranking": ranking,
+        "updatedAt": datetime.now(timezone.utc).isoformat(),
         "sites": [
             {k: v for k, v in s.items() if k != "rss"}
             for s in SITES

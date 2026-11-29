@@ -5,6 +5,9 @@ let currentSite = 'all';
 let digestMode = false;
 let autoRefreshTimer = null;
 let isLoading = false;
+let allRanking = [];
+let currentView = localStorage.getItem('detoxView') === 'ranking' ? 'ranking' : 'news';
+let dataLoaded = false;
 
 // ===== DOM Elements =====
 const loadingState = document.getElementById('loadingState');
@@ -19,6 +22,10 @@ const btnDigestMode = document.getElementById('btnDigestMode');
 const autoRefreshToggle = document.getElementById('autoRefresh');
 const siteTabs = document.getElementById('siteTabs').querySelector('.tabs-inner');
 const toast = document.getElementById('toast');
+const rankingView = document.getElementById('rankingView');
+const rankingList = document.getElementById('rankingList');
+const statsBar = document.querySelector('.stats-bar');
+const siteTabsNav = document.getElementById('siteTabs');
 
 // ===== Utility Functions =====
 function timeAgo(dateStr) {
@@ -65,6 +72,7 @@ async function fetchAllSites() {
   errorState.classList.add('hidden');
   articlesGrid.classList.add('hidden');
   emptyState.classList.add('hidden');
+  rankingView.classList.add('hidden');
   btnRefresh.classList.add('loading');
 
   try {
@@ -76,8 +84,9 @@ async function fetchAllSites() {
 
     allArticles = data.articles;
     sitesConfig = data.sites || [];
+    allRanking = data.ranking || [];
 
-    if (allArticles.length === 0) {
+    if (allArticles.length === 0 && allRanking.length === 0) {
       loadingState.classList.add('hidden');
       errorState.classList.remove('hidden');
       return;
@@ -89,10 +98,11 @@ async function fetchAllSites() {
     lastUpdatedEl.textContent = `最終更新: ${formatTime(data.updatedAt)}`;
 
     buildTabs(allArticles);
-    renderArticles();
+    renderRanking();
 
     loadingState.classList.add('hidden');
-    articlesGrid.classList.remove('hidden');
+    dataLoaded = true;
+    applyView();
     showToast(`✅ ${allArticles.length}件の記事を取得しました`);
 
   } catch (err) {
@@ -226,7 +236,72 @@ function buildCard(article, index) {
   return card;
 }
 
+// ===== View Switch (ニュース / ランキング) =====
+function applyView() {
+  document.querySelectorAll('.view-btn').forEach(btn => {
+    btn.classList.toggle('active', btn.dataset.view === currentView);
+  });
+  const isRanking = currentView === 'ranking';
+  statsBar.classList.toggle('hidden', isRanking);
+  siteTabsNav.classList.toggle('hidden', isRanking);
+  if (!dataLoaded) return;
+
+  if (isRanking) {
+    articlesGrid.classList.add('hidden');
+    emptyState.classList.add('hidden');
+    rankingView.classList.remove('hidden');
+  } else {
+    rankingView.classList.add('hidden');
+    renderArticles();
+  }
+}
+
+function switchView(view) {
+  if (view === currentView) return;
+  currentView = view;
+  localStorage.setItem('detoxView', view);
+  applyView();
+  window.scrollTo({ top: 0 });
+}
+
+// ===== Render Yahoo! Ranking =====
+function renderRanking() {
+  rankingList.innerHTML = '';
+  if (allRanking.length === 0) {
+    rankingList.innerHTML = '<li class="ranking-empty">ランキングを取得できませんでした</li>';
+    return;
+  }
+  allRanking.forEach((item, i) => {
+    const li = document.createElement('li');
+    li.className = 'ranking-item' + (item.rank <= 3 ? ` top top-${item.rank}` : '');
+    li.style.animationDelay = `${Math.min(i * 0.02, 0.4)}s`;
+    const badges = [
+      item.hasVideo ? '<span class="ranking-badge">▶ 動画</span>' : '',
+      item.isPay ? '<span class="ranking-badge pay">有料</span>' : '',
+    ].join('');
+    li.innerHTML = `
+      <span class="ranking-rank">${item.rank}</span>
+      <div class="ranking-body">
+        <p class="ranking-headline">${escapeHtml(item.title)}</p>
+        <div class="ranking-meta">
+          <span>${escapeHtml(item.media)}</span>
+          ${item.date ? `<span>${escapeHtml(item.date)}</span>` : ''}
+          ${badges}
+        </div>
+      </div>
+      ${item.thumbnail ? `<img class="ranking-thumb" src="${escapeHtml(item.thumbnail)}" loading="lazy" alt="">` : ''}
+    `;
+    li.addEventListener('click', () => {
+      window.open(item.link, '_blank', 'noopener,noreferrer');
+    });
+    rankingList.appendChild(li);
+  });
+}
+
 // ===== Event Listeners =====
+document.querySelectorAll('.view-btn').forEach(btn => {
+  btn.addEventListener('click', () => switchView(btn.dataset.view));
+});
 btnRefresh.addEventListener('click', fetchAllSites);
 document.getElementById('btnRetry').addEventListener('click', fetchAllSites);
 
@@ -251,4 +326,5 @@ autoRefreshToggle.addEventListener('change', () => {
 document.getElementById('tab-all').addEventListener('click', () => selectTab('all'));
 
 // ===== Initial Load =====
+applyView();
 fetchAllSites();

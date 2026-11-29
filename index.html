@@ -49,6 +49,14 @@
     </div>
   </header>
 
+  <!-- View switch -->
+  <div class="view-switch">
+    <div class="view-switch-inner">
+      <button class="view-btn active" data-view="news" id="viewNews">📰 ニュース</button>
+      <button class="view-btn" data-view="ranking" id="viewRanking">🏆 Yahoo!ランキング</button>
+    </div>
+  </div>
+
   <!-- Stats bar -->
   <div class="stats-bar">
     <div class="stats-bar-inner">
@@ -108,6 +116,15 @@
     <div class="empty-state hidden" id="emptyState">
       <div class="empty-icon">📭</div>
       <p class="empty-text">表示できる記事がありません</p>
+    </div>
+
+    <!-- Yahoo! ranking -->
+    <div class="ranking-view hidden" id="rankingView">
+      <div class="ranking-header">
+        <span class="ranking-title">Yahoo!ニュース アクセスランキング（総合）</span>
+        <a class="ranking-source" href="https://news.yahoo.co.jp/ranking/access/news" target="_blank" rel="noopener noreferrer">元ページ ↗</a>
+      </div>
+      <ol class="ranking-list" id="rankingList"></ol>
     </div>
   </main>
 
