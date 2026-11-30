@@ -6,7 +6,20 @@ let digestMode = false;
 let autoRefreshTimer = null;
 let isLoading = false;
 let allRanking = [];
-let currentView = localStorage.getItem('detoxView') === 'ranking' ? 'ranking' : 'news';
+let allCommentRanking = [];
+const RANKING_VIEWS = {
+  ranking: {
+    title: 'Yahoo!ニュース アクセスランキング（総合）',
+    url: 'https://news.yahoo.co.jp/ranking/access/news',
+    data: () => allRanking,
+  },
+  comment: {
+    title: 'Yahoo!ニュース コメントランキング',
+    url: 'https://news.yahoo.co.jp/ranking/comment',
+    data: () => allCommentRanking,
+  },
+};
+let currentView = RANKING_VIEWS[localStorage.getItem('detoxView')] ? localStorage.getItem('detoxView') : 'news';
 let dataLoaded = false;
 
 // ===== DOM Elements =====
@@ -85,8 +98,9 @@ async function fetchAllSites() {
     allArticles = data.articles;
     sitesConfig = data.sites || [];
     allRanking = data.ranking || [];
+    allCommentRanking = data.commentRanking || [];
 
-    if (allArticles.length === 0 && allRanking.length === 0) {
+    if (allArticles.length === 0 && allRanking.length === 0 && allCommentRanking.length === 0) {
       loadingState.classList.add('hidden');
       errorState.classList.remove('hidden');
       return;
@@ -98,7 +112,6 @@ async function fetchAllSites() {
     lastUpdatedEl.textContent = `最終更新: ${formatTime(data.updatedAt)}`;
 
     buildTabs(allArticles);
-    renderRanking();
 
     loadingState.classList.add('hidden');
     dataLoaded = true;
@@ -241,7 +254,7 @@ function applyView() {
   document.querySelectorAll('.view-btn').forEach(btn => {
     btn.classList.toggle('active', btn.dataset.view === currentView);
   });
-  const isRanking = currentView === 'ranking';
+  const isRanking = currentView in RANKING_VIEWS;
   statsBar.classList.toggle('hidden', isRanking);
   siteTabsNav.classList.toggle('hidden', isRanking);
   if (!dataLoaded) return;
@@ -249,6 +262,7 @@ function applyView() {
   if (isRanking) {
     articlesGrid.classList.add('hidden');
     emptyState.classList.add('hidden');
+    renderRanking();
     rankingView.classList.remove('hidden');
   } else {
     rankingView.classList.add('hidden');
@@ -266,16 +280,25 @@ function switchView(view) {
 
 // ===== Render Yahoo! Ranking =====
 function renderRanking() {
+  const conf = RANKING_VIEWS[currentView];
+  if (!conf) return;
+  document.getElementById('rankingTitle').textContent = conf.title;
+  document.getElementById('rankingSource').href = conf.url;
+  const list = conf.data();
+
   rankingList.innerHTML = '';
-  if (allRanking.length === 0) {
+  if (list.length === 0) {
     rankingList.innerHTML = '<li class="ranking-empty">ランキングを取得できませんでした</li>';
     return;
   }
-  allRanking.forEach((item, i) => {
+  list.forEach((item, i) => {
     const li = document.createElement('li');
     li.className = 'ranking-item' + (item.rank <= 3 ? ` top top-${item.rank}` : '');
     li.style.animationDelay = `${Math.min(i * 0.02, 0.4)}s`;
+    const posts = Number(item.hourlyPosts);
     const badges = [
+      currentView === 'comment' && posts > 0
+        ? `<span class="ranking-badge comment" title="直近1時間のコメント数">💬 ${posts.toLocaleString()}件/時</span>` : '',
       item.hasVideo ? '<span class="ranking-badge">▶ 動画</span>' : '',
       item.isPay ? '<span class="ranking-badge pay">有料</span>' : '',
     ].join('');

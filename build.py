@@ -236,13 +236,16 @@ def sort_key(a):
         pass
     return 0.0
 
-# ===== Yahoo!ニュース アクセスランキング =====
-YAHOO_RANKING_URL = "https://news.yahoo.co.jp/ranking/access/news"
+# ===== Yahoo!ニュース ランキング（アクセス / コメント） =====
+YAHOO_RANKINGS = {
+    "ranking": "https://news.yahoo.co.jp/ranking/access/news",
+    "commentRanking": "https://news.yahoo.co.jp/ranking/comment",
+}
 
-def fetch_yahoo_ranking():
+def fetch_yahoo_ranking(key):
     """ランキングページに埋め込まれた __PRELOADED_STATE__ からTOP40を取得"""
     req = urllib.request.Request(
-        YAHOO_RANKING_URL,
+        YAHOO_RANKINGS[key],
         headers={'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
     )
     try:
@@ -256,27 +259,29 @@ def fetch_yahoo_ranking():
         for x in state.get("rankingFeed", {}).get("list", []):
             if not x.get("headline") or not x.get("newsLink"):
                 continue
+            thumb = (x.get("resizedThumbUrl") or {}).get("jpeg") or (x.get("thumb") or {}).get("url", "")
             ranking.append({
                 "rank": x.get("rankingNumber"),
                 "title": x.get("headline"),
                 "media": x.get("mediaName", ""),
                 "link": x.get("newsLink"),
-                "thumbnail": (x.get("thumb") or {}).get("url", ""),
+                "thumbnail": thumb,
                 "date": f"{x.get('dateString', '')} {x.get('timeString', '')}".strip(),
                 "hasVideo": bool(x.get("hasVideo")),
                 "isPay": bool(x.get("isPay")),
+                "hourlyPosts": x.get("hourlyPosts"),
             })
-        print(f"[yahoo-ranking] OK: {len(ranking)} items")
+        print(f"[yahoo-{key}] OK: {len(ranking)} items")
         return ranking
     except Exception as e:
-        print(f"[yahoo-ranking] FAIL: {e}")
+        print(f"[yahoo-{key}] FAIL: {e}")
         return None
 
-def load_previous_ranking():
+def load_previous(key):
     """取得失敗時は前回のランキングを使い回す"""
     try:
         with open('articles.json', encoding='utf-8') as f:
-            return json.load(f).get("ranking", [])
+            return json.load(f).get(key, [])
     except Exception:
         return []
 
@@ -284,11 +289,12 @@ def build():
     from concurrent.futures import ThreadPoolExecutor
     print("Fetching feeds...")
     with ThreadPoolExecutor(max_workers=10) as executor:
-        ranking_future = executor.submit(fetch_yahoo_ranking)
+        ranking_futures = {k: executor.submit(fetch_yahoo_ranking, k) for k in YAHOO_RANKINGS}
         results = list(executor.map(fetch_site, SITES))
-        ranking = ranking_future.result()
-    if ranking is None:
-        ranking = load_previous_ranking()
+        rankings = {k: f.result() for k, f in ranking_futures.items()}
+    for k, v in rankings.items():
+        if v is None:
+            rankings[k] = load_previous(k)
     
     articles = [a for site_articles in results for a in site_articles]
     articles.sort(key=sort_key, reverse=True)
@@ -296,7 +302,8 @@ def build():
     data = {
         "ok": True,
         "articles": articles,
-        "ranking": ranking,
+        "ranking": rankings["ranking"],
+        "commentRanking": rankings["commentRanking"],
         "updatedAt": datetime.now(timezone.utc).isoformat(),
         "sites": [
             {k: v for k, v in s.items() if k != "rss"}

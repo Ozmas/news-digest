@@ -53,7 +53,8 @@
   <div class="view-switch">
     <div class="view-switch-inner">
       <button class="view-btn active" data-view="news" id="viewNews">📰 ニュース</button>
-      <button class="view-btn" data-view="ranking" id="viewRanking">🏆 Yahoo!ランキング</button>
+      <button class="view-btn" data-view="ranking" id="viewRanking">🏆 アクセス</button>
+      <button class="view-btn" data-view="comment" id="viewComment">💬 ヤフコメ</button>
     </div>
   </div>
 
@@ -121,8 +122,8 @@
     <!-- Yahoo! ranking -->
     <div class="ranking-view hidden" id="rankingView">
       <div class="ranking-header">
-        <span class="ranking-title">Yahoo!ニュース アクセスランキング（総合）</span>
-        <a class="ranking-source" href="https://news.yahoo.co.jp/ranking/access/news" target="_blank" rel="noopener noreferrer">元ページ ↗</a>
+        <span class="ranking-title" id="rankingTitle">Yahoo!ニュース アクセスランキング（総合）</span>
+        <a class="ranking-source" id="rankingSource" href="https://news.yahoo.co.jp/ranking/access/news" target="_blank" rel="noopener noreferrer">元ページ ↗</a>
       </div>
       <ol class="ranking-list" id="rankingList"></ol>
     </div>
