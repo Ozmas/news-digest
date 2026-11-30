@@ -734,7 +734,17 @@ body {
 .ranking-item.top-3 .ranking-rank { color: #fb923c; font-size: 20px; }
 .ranking-item.top { border-color: rgba(251, 191, 36, 0.25); }
 
-.ranking-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 6px; }
+.ranking-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+
+.ranking-media {
+  font-size: 11px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ranking-date { white-space: nowrap; }
 
 .ranking-headline {
   font-size: 14px;
@@ -749,14 +759,17 @@ body {
 
 .ranking-meta {
   display: flex;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   align-items: center;
-  gap: 10px;
+  gap: 8px;
   font-size: 11px;
   color: var(--text-muted);
+  overflow: hidden;
 }
 
 .ranking-badge {
+  flex-shrink: 0;
+  white-space: nowrap;
   padding: 1px 7px;
   border-radius: 8px;
   background: rgba(96, 165, 250, 0.15);

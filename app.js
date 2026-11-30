@@ -306,9 +306,9 @@ function renderRanking() {
       <span class="ranking-rank">${item.rank}</span>
       <div class="ranking-body">
         <p class="ranking-headline">${escapeHtml(item.title)}</p>
+        <p class="ranking-media">${escapeHtml(item.media)}</p>
         <div class="ranking-meta">
-          <span>${escapeHtml(item.media)}</span>
-          ${item.date ? `<span>${escapeHtml(item.date)}</span>` : ''}
+          <span class="ranking-date">${escapeHtml(item.date || '')}</span>
           ${badges}
         </div>
       </div>
