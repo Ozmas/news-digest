@@ -2,6 +2,19 @@
   "ok": true,
   "articles": [
     {
+      "siteId": "hachima",
+      "siteName": "はちま起稿",
+      "siteShortName": "はちま",
+      "siteColor": "#f472b6",
+      "siteGradient": "linear-gradient(135deg, #f472b6, #fb923c)",
+      "siteBgAlpha": "rgba(244, 114, 182, 0.12)",
+      "title": "明治ミルクチョコレートから銀紙が消滅！？紙だけパッケージが発売",
+      "description": "続きを読む",
+      "link": "http://blog.esuteru.com/archives/10593302.html",
+      "pubDate": "2026-12-11T05:00:18+09:00",
+      "thumbnail": "https://livedoor.blogimg.jp/hatima/imgs/8/b/8b8d6c0d.png"
+    },
+    {
       "siteId": "jin",
       "siteName": "俺的ゲーム速報＠刃",
       "siteShortName": "俺的",
@@ -455,19 +468,6 @@
       "link": "http://blog.esuteru.com/archives/10593250.html",
       "pubDate": "2026-12-10T18:20:27+09:00",
       "thumbnail": "https://livedoor.blogimg.jp/hatima/imgs/e/1/e103d86b-s.jpg"
-    },
-    {
-      "siteId": "hachima",
-      "siteName": "はちま起稿",
-      "siteShortName": "はちま",
-      "siteColor": "#f472b6",
-      "siteGradient": "linear-gradient(135deg, #f472b6, #fb923c)",
-      "siteBgAlpha": "rgba(244, 114, 182, 0.12)",
-      "title": "【悲報】43歳無職男、車いすの足を置く部分に小型カメラを装着し盗撮 →書類送検「◯◯◯◯回ぐらいやった」",
-      "description": "続きを読む",
-      "link": "http://blog.esuteru.com/archives/10593194.html",
-      "pubDate": "2026-12-10T18:00:46+09:00",
-      "thumbnail": "https://livedoor.blogimg.jp/hatima/imgs/8/4/84ef7426.png"
     },
     {
       "siteId": "jin",
@@ -2144,7 +2144,7 @@
       "date": "12/10(木) 5:00",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 194
+      "hourlyPosts": 193
     },
     {
       "rank": 2,
@@ -2166,7 +2166,7 @@
       "date": "12/10(木) 20:09",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 152
+      "hourlyPosts": 150
     },
     {
       "rank": 4,
@@ -2188,21 +2188,10 @@
       "date": "12/10(木) 11:00",
       "hasVideo": true,
       "isPay": false,
-      "hourlyPosts": 138
+      "hourlyPosts": 136
     },
     {
       "rank": 6,
-      "title": "〈陸自“私的訓練”でリンチ死か〉「想像していた10倍ひどい。覚悟してください」被害者の20代幹部自衛官は以前の訓練でも骨折…「病院は行きにくい」と母親に明かしていた",
-      "media": "集英社オンライン",
-      "link": "https://news.yahoo.co.jp/articles/5628c96a2bf4ee37dd37001246066cc559f3a9ad",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00259530-shueisha-000-4-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=450&ch=450&exp=10800",
-      "date": "12/10(木) 12:00",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 133
-    },
-    {
-      "rank": 7,
       "title": "北朝鮮が弾道ミサイルの可能性があるものを発射　EEZ外に落下か　変則軌道で飛翔の可能性も　防衛省",
       "media": "FNNプライムオンライン（フジテレビ系）",
       "link": "https://news.yahoo.co.jp/articles/16000888b905b941088e678310d32e98a2c87ec3",
@@ -2211,6 +2200,17 @@
       "hasVideo": true,
       "isPay": false,
       "hourlyPosts": 131
+    },
+    {
+      "rank": 7,
+      "title": "〈陸自“私的訓練”でリンチ死か〉「想像していた10倍ひどい。覚悟してください」被害者の20代幹部自衛官は以前の訓練でも骨折…「病院は行きにくい」と母親に明かしていた",
+      "media": "集英社オンライン",
+      "link": "https://news.yahoo.co.jp/articles/5628c96a2bf4ee37dd37001246066cc559f3a9ad",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00259530-shueisha-000-4-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=450&ch=450&exp=10800",
+      "date": "12/10(木) 12:00",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 129
     },
     {
       "rank": 8,
@@ -2232,7 +2232,7 @@
       "date": "12/10(木) 11:19",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 108
+      "hourlyPosts": 107
     },
     {
       "rank": 10,
@@ -2280,17 +2280,6 @@
     },
     {
       "rank": 14,
-      "title": "習近平が｢日本に行くな｣と煽って1年経った結果…中国人客が約449万人減なのに､訪日消費が過去最高の理由",
-      "media": "プレジデントオンライン",
-      "link": "https://news.yahoo.co.jp/articles/b3e244470de2f54818fb542d54002d5bac6ac9f3",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00123804-president-000-8-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=893&ch=893&exp=10800",
-      "date": "12/10(木) 7:15",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 84
-    },
-    {
-      "rank": 15,
       "title": "「なめとんか」いのちの党・奥田ふみよ議員　国会欠席→同日にYouTube生配信で党幹部はブチギレも…かつての“仲間”は「偉い！褒めよう」と大絶賛",
       "media": "女性自身",
       "link": "https://news.yahoo.co.jp/articles/a3428f531fd0a111b8afc793905dc4b6f5cdf09c",
@@ -2299,6 +2288,17 @@
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": 84
+    },
+    {
+      "rank": 15,
+      "title": "習近平が｢日本に行くな｣と煽って1年経った結果…中国人客が約449万人減なのに､訪日消費が過去最高の理由",
+      "media": "プレジデントオンライン",
+      "link": "https://news.yahoo.co.jp/articles/b3e244470de2f54818fb542d54002d5bac6ac9f3",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00123804-president-000-8-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=893&ch=893&exp=10800",
+      "date": "12/10(木) 7:15",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 83
     },
     {
       "rank": 16,
@@ -2331,7 +2331,7 @@
       "date": "12/10(木) 8:04",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 77
+      "hourlyPosts": 76
     },
     {
       "rank": 19,
@@ -2386,7 +2386,7 @@
       "date": "12/10(木) 20:48",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 64
+      "hourlyPosts": 63
     },
     {
       "rank": 24,
@@ -2445,17 +2445,6 @@
     },
     {
       "rank": 29,
-      "title": "【Ｆ１】ホンダがＦ１撤退の可能性　アストンＭが提携解消か「オーナーがメルセデスと会談」＝英メディア",
-      "media": "東スポWEB",
-      "link": "https://news.yahoo.co.jp/articles/919f5c1f348a3ea8faf3f295ff4fb41d02f93d1a",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00412779-tospoweb-000-3-view.jpg?pri=l&w=192&h=192&order=c2r&cx=209&cy=0&cw=800&ch=800&exp=10800",
-      "date": "12/10(木) 13:40",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 57
-    },
-    {
-      "rank": 30,
       "title": "北陸新幹線で「トイレで盗撮された」と非常ボタン 福井駅で停車、約950人に影響",
       "media": "石川テレビ",
       "link": "https://news.yahoo.co.jp/articles/7776d8bf85588f1a08b75e0ab58fa37c67268d8f",
@@ -2466,18 +2455,7 @@
       "hourlyPosts": 57
     },
     {
-      "rank": 31,
-      "title": "麻生泰医師、タトゥー禁止の施設について持論「何があかんの？イジメ差別じゃないかな～」",
-      "media": "スポニチアネックス",
-      "link": "https://news.yahoo.co.jp/articles/abb56c596cc4b4fa8d27590de9b7fdd855f2486a",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000387-spnannex-000-5-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=393&ch=393&exp=10800",
-      "date": "12/10(木) 20:21",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 56
-    },
-    {
-      "rank": 32,
+      "rank": 30,
       "title": "足利事件で再審無罪、菅家利和さん死去　17年半に及ぶ拘束、80歳",
       "media": "朝日新聞",
       "link": "https://news.yahoo.co.jp/articles/0561c336a22656caf3072d444e164c392cb3b30f",
@@ -2488,7 +2466,7 @@
       "hourlyPosts": 56
     },
     {
-      "rank": 33,
+      "rank": 31,
       "title": "新幹線駅の市営駐車場に4年9カ月放置された車、市が強制撤去へ　書類や面会でも応じず市が提訴し勝訴　駐車料金は1台およそ54万円　所有者に撤去費用も請求へ　富山・黒部市",
       "media": "FNNプライムオンライン",
       "link": "https://news.yahoo.co.jp/articles/f51c4aed6820d533fbc6993b8d9d2e5d4abbc04a",
@@ -2496,15 +2474,37 @@
       "date": "12/10(木) 20:48",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 55
+      "hourlyPosts": 54
     },
     {
-      "rank": 34,
+      "rank": 32,
       "title": "国会会期延長へ　1週間軸に調整　消費減税法案など成立図る",
       "media": "毎日新聞",
       "link": "https://news.yahoo.co.jp/articles/fab2d47b94ddb10d71e82cfd5a0e742862fb9653",
       "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000085-mai-000-4-view.jpg?pri=l&w=192&h=192&order=c2r&cx=134&cy=0&cw=523&ch=523&exp=10800",
       "date": "12/10(木) 20:44",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 54
+    },
+    {
+      "rank": 33,
+      "title": "麻生泰医師、タトゥー禁止の施設について持論「何があかんの？イジメ差別じゃないかな～」",
+      "media": "スポニチアネックス",
+      "link": "https://news.yahoo.co.jp/articles/abb56c596cc4b4fa8d27590de9b7fdd855f2486a",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00000387-spnannex-000-5-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=393&ch=393&exp=10800",
+      "date": "12/10(木) 20:21",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 54
+    },
+    {
+      "rank": 34,
+      "title": "【Ｆ１】ホンダがＦ１撤退の可能性　アストンＭが提携解消か「オーナーがメルセデスと会談」＝英メディア",
+      "media": "東スポWEB",
+      "link": "https://news.yahoo.co.jp/articles/919f5c1f348a3ea8faf3f295ff4fb41d02f93d1a",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261210-00412779-tospoweb-000-3-view.jpg?pri=l&w=192&h=192&order=c2r&cx=209&cy=0&cw=800&ch=800&exp=10800",
+      "date": "12/10(木) 13:40",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": 54
@@ -2576,7 +2576,7 @@
       "hourlyPosts": 45
     }
   ],
-  "updatedAt": "2026-12-10T20:00:51.279798+00:00",
+  "updatedAt": "2026-12-10T20:03:46.212729+00:00",
   "sites": [
     {
       "id": "hachima",
