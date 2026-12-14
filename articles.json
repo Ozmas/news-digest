@@ -2,6 +2,19 @@
   "ok": true,
   "articles": [
     {
+      "siteId": "jin",
+      "siteName": "俺的ゲーム速報＠刃",
+      "siteShortName": "俺的",
+      "siteColor": "#60a5fa",
+      "siteGradient": "linear-gradient(135deg, #60a5fa, #a78bfa)",
+      "siteBgAlpha": "rgba(96, 165, 250, 0.12)",
+      "title": "X民「息子がインフル罹って子供部屋に隔離してるんだけど、2階から○○を投げ下ろしてくる」→ガチのバイオテロで11万いいね突破ｗｗｗｗｗｗｗｗｗ",
+      "description": "続きを読む",
+      "link": "https://jin115.com/archives/52464272.html",
+      "pubDate": "2026-12-14T09:00:40+09:00",
+      "thumbnail": "https://livedoor.blogimg.jp/jin115/imgs/a/4/a47f00de.jpg"
+    },
+    {
       "siteId": "rocketnews",
       "siteName": "ロケットニュース24",
       "siteShortName": "ロケニュー",
@@ -845,19 +858,6 @@
       "link": "https://jin115.com/archives/52464226.html",
       "pubDate": "2026-12-13T14:00:38+09:00",
       "thumbnail": "https://livedoor.blogimg.jp/jin115/imgs/2/9/29367e5e.jpg"
-    },
-    {
-      "siteId": "jin",
-      "siteName": "俺的ゲーム速報＠刃",
-      "siteShortName": "俺的",
-      "siteColor": "#60a5fa",
-      "siteGradient": "linear-gradient(135deg, #60a5fa, #a78bfa)",
-      "siteBgAlpha": "rgba(96, 165, 250, 0.12)",
-      "title": "【悲報】トヨタが40年かけて築いたイタリアの自動車シェア、中国にわずか4年で到達されてしまう・・・",
-      "description": "続きを読む",
-      "link": "https://jin115.com/archives/52464223.html",
-      "pubDate": "2026-12-13T13:00:29+09:00",
-      "thumbnail": "https://livedoor.blogimg.jp/jin115/imgs/f/4/f4d04925.jpg"
     },
     {
       "siteId": "rocketnews",
@@ -2155,7 +2155,7 @@
       "date": "12/14(月) 4:00",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 145
+      "hourlyPosts": 147
     },
     {
       "rank": 3,
@@ -2177,10 +2177,21 @@
       "date": "12/14(月) 5:11",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 114
+      "hourlyPosts": 118
     },
     {
       "rank": 5,
+      "title": "「これは脱税になってしまうのでは」関芳弘文科相の“脱税”疑惑を元秘書が告発〈所得税欄は空白、控除金額は「0円」と…〉",
+      "media": "文春オンライン",
+      "link": "https://news.yahoo.co.jp/articles/a9f5f2d50ebb1b989b2356b68d5b985ac316eab1",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00094556-bunshun-000-3-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=149&cw=1873&ch=1873&exp=10800",
+      "date": "12/14(月) 8:12",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 115
+    },
+    {
+      "rank": 6,
       "title": "杉村太蔵氏、防衛費増大の原因に「外交の失敗があるんじゃないか」高市首相の責任を指摘",
       "media": "日刊スポーツ",
       "link": "https://news.yahoo.co.jp/articles/da3722b891e7768a15e4063bed6bbcd230e693cc",
@@ -2191,7 +2202,7 @@
       "hourlyPosts": 113
     },
     {
-      "rank": 6,
+      "rank": 7,
       "title": "「夫がAVを観て採精することに抵抗感」SNSで波紋を呼んだ不妊治療の「採精室」はなぜ必要？ 産婦人科医2人に聞いた",
       "media": "集英社オンライン",
       "link": "https://news.yahoo.co.jp/articles/6b10c97d96b9cc59708cfdad9be12fb640616798",
@@ -2202,18 +2213,18 @@
       "hourlyPosts": 111
     },
     {
-      "rank": 7,
-      "title": "「これは脱税になってしまうのでは」関芳弘文科相の“脱税”疑惑を元秘書が告発〈所得税欄は空白、控除金額は「0円」と…〉",
-      "media": "文春オンライン",
-      "link": "https://news.yahoo.co.jp/articles/a9f5f2d50ebb1b989b2356b68d5b985ac316eab1",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00094556-bunshun-000-3-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=149&cw=1873&ch=1873&exp=10800",
-      "date": "12/14(月) 8:12",
+      "rank": 8,
+      "title": "ムチと竹刀の集団暴行で20代陸尉が死去…「厳しい尋問を想定なら万全の医療体制が必須」…疑惑の“私的訓練”に「嫌でも断れない人間関係があったのでは」",
+      "media": "デイリー新潮",
+      "link": "https://news.yahoo.co.jp/articles/10f912344ac59a1199b8af695b15646ce90c0014",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-01533672-shincho-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=227&cy=0&cw=800&ch=800&exp=10800",
+      "date": "12/14(月) 6:05",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 104
+      "hourlyPosts": 101
     },
     {
-      "rank": 8,
+      "rank": 9,
       "title": "さくらももこさんの息子　「さくらめろん」さん来年2月作家デビュー　「母の魅力伝えたかった」",
       "media": "スポニチアネックス",
       "link": "https://news.yahoo.co.jp/articles/47f4818ef3eff5fc9ef219d7f29269d78dd20238",
@@ -2224,17 +2235,6 @@
       "hourlyPosts": 101
     },
     {
-      "rank": 9,
-      "title": "ムチと竹刀の集団暴行で20代陸尉が死去…「厳しい尋問を想定なら万全の医療体制が必須」…疑惑の“私的訓練”に「嫌でも断れない人間関係があったのでは」",
-      "media": "デイリー新潮",
-      "link": "https://news.yahoo.co.jp/articles/10f912344ac59a1199b8af695b15646ce90c0014",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-01533672-shincho-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=227&cy=0&cw=800&ch=800&exp=10800",
-      "date": "12/14(月) 6:05",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 100
-    },
-    {
       "rank": 10,
       "title": "「さすがにマズいのでは」　秋篠宮さまの「定年発言」に宮内庁の波紋続く",
       "media": "デイリー新潮",
@@ -2243,10 +2243,21 @@
       "date": "12/14(月) 5:50",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 94
+      "hourlyPosts": 93
     },
     {
       "rank": 11,
+      "title": "「パンチくんの死」で市川市動植物園に投げられた非難の数々　園課長は悲痛「運営に関する責任は、私に」",
+      "media": "J-CASTニュース",
+      "link": "https://news.yahoo.co.jp/articles/cea935986896f2a30306db6256b0e73b1107ae15",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00015002-jct-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=200&cy=0&cw=800&ch=800&exp=10800",
+      "date": "12/14(月) 7:40",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 91
+    },
+    {
+      "rank": 12,
       "title": "ロシア、新型ICBMを実戦配備　プーチン氏、核戦力を強化",
       "media": "共同通信",
       "link": "https://news.yahoo.co.jp/articles/6af168699a195fe7752163c442b11f5242a7ec55",
@@ -2257,7 +2268,7 @@
       "hourlyPosts": 90
     },
     {
-      "rank": 12,
+      "rank": 13,
       "title": "14日の関東　昼頃まで雨が降り続く　気温は朝から横ばいで10℃前後　寒さ対策を",
       "media": "日本気象協会tenki.jp",
       "link": "https://news.yahoo.co.jp/articles/2e8403dddc8f144f08d860d43bb5fe1f9cb48f0e",
@@ -2268,7 +2279,7 @@
       "hourlyPosts": 89
     },
     {
-      "rank": 13,
+      "rank": 14,
       "title": "乃木坂４６・奥田いろは、熱愛報道を謝罪　活動休止を発表　一部週刊誌で俳優・小南光司とのデートが発覚",
       "media": "スポーツ報知",
       "link": "https://news.yahoo.co.jp/articles/776695285740ecae4c2e7e657a0017b6a9ee7aa5",
@@ -2279,7 +2290,7 @@
       "hourlyPosts": 85
     },
     {
-      "rank": 14,
+      "rank": 15,
       "title": "きょう参院本会議で消費税減税法案を採決　与党側は“逆転可決”目指す方針",
       "media": "TBS NEWS DIG Powered by JNN",
       "link": "https://news.yahoo.co.jp/articles/12ed94d64b909b64bbf24c8c8d5ee98e88b57488",
@@ -2288,17 +2299,6 @@
       "hasVideo": true,
       "isPay": false,
       "hourlyPosts": 85
-    },
-    {
-      "rank": 15,
-      "title": "「パンチくんの死」で市川市動植物園に投げられた非難の数々　園課長は悲痛「運営に関する責任は、私に」",
-      "media": "J-CASTニュース",
-      "link": "https://news.yahoo.co.jp/articles/cea935986896f2a30306db6256b0e73b1107ae15",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00015002-jct-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=200&cy=0&cw=800&ch=800&exp=10800",
-      "date": "12/14(月) 7:40",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 83
     },
     {
       "rank": 16,
@@ -2324,22 +2324,22 @@
     },
     {
       "rank": 18,
-      "title": "パドック周回中に男性ファンの「止まれ」を受け、JRAが公式HPで注意喚起",
-      "media": "日刊スポーツ",
-      "link": "https://news.yahoo.co.jp/articles/0237fbbe2dfd9709d1f8767f8860cac4b72248ae",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-42130675-nksports-000-11-view.jpg?pri=l&w=192&h=192&order=c2r&cx=388&cy=0&cw=725&ch=725&exp=10800",
-      "date": "12/13(日) 14:33",
+      "title": "JRA名ジョッキーにまさかの“異変”!?… 残り3戦、秋G1未勝利なら通年免許取得後初の事態に",
+      "media": "スポーティングニュース日本版",
+      "link": "https://news.yahoo.co.jp/articles/ea0c04466e5f63fb44e335b67528f2acc50cf5f1",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00015033-sporting-000-1-view.png?pri=l&w=192&h=192&order=c2r&cx=280&cy=0&cw=720&ch=720&fmt=jpeg&q=85&exp=10800",
+      "date": "12/14(月) 6:40",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": 75
     },
     {
       "rank": 19,
-      "title": "JRA名ジョッキーにまさかの“異変”!?… 残り3戦、秋G1未勝利なら通年免許取得後初の事態に",
-      "media": "スポーティングニュース日本版",
-      "link": "https://news.yahoo.co.jp/articles/ea0c04466e5f63fb44e335b67528f2acc50cf5f1",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00015033-sporting-000-1-view.png?pri=l&w=192&h=192&order=c2r&cx=280&cy=0&cw=720&ch=720&fmt=jpeg&q=85&exp=10800",
-      "date": "12/14(月) 6:40",
+      "title": "パドック周回中に男性ファンの「止まれ」を受け、JRAが公式HPで注意喚起",
+      "media": "日刊スポーツ",
+      "link": "https://news.yahoo.co.jp/articles/0237fbbe2dfd9709d1f8767f8860cac4b72248ae",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-42130675-nksports-000-11-view.jpg?pri=l&w=192&h=192&order=c2r&cx=388&cy=0&cw=725&ch=725&exp=10800",
+      "date": "12/13(日) 14:33",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": 75
@@ -2364,7 +2364,7 @@
       "date": "12/13(日) 12:08",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 68
+      "hourlyPosts": 67
     },
     {
       "rank": 22,
@@ -2379,22 +2379,22 @@
     },
     {
       "rank": 23,
-      "title": "頭に袋をかぶせて顔面を殴打…陸自3尉の命を奪った“私的な訓練”は「“SERE訓練”のつもりだったのではないか」の声も　専門家は「今回の死亡事件には憤りしかない」",
-      "media": "デイリー新潮",
-      "link": "https://news.yahoo.co.jp/articles/0db759a5add6f95914a5a58b3f49bcdfec41c3b7",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-01533648-shincho-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=213&cy=0&cw=800&ch=800&exp=10800",
-      "date": "12/14(月) 6:04",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 63
-    },
-    {
-      "rank": 24,
       "title": "【DeNA】今オフ助っ人第２号、前アストロズ・ベラスケス獲得へ　メジャー通算37発右の大砲",
       "media": "日刊スポーツ",
       "link": "https://news.yahoo.co.jp/articles/7e2be212a46f473ebe1ed51ce1cd14567463df5b",
       "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-42131066-nksports-000-30-view.jpg?pri=l&w=192&h=192&order=c2r&cx=374&cy=0&cw=1000&ch=1000&exp=10800",
       "date": "12/14(月) 5:00",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 65
+    },
+    {
+      "rank": 24,
+      "title": "頭に袋をかぶせて顔面を殴打…陸自3尉の命を奪った“私的な訓練”は「“SERE訓練”のつもりだったのではないか」の声も　専門家は「今回の死亡事件には憤りしかない」",
+      "media": "デイリー新潮",
+      "link": "https://news.yahoo.co.jp/articles/0db759a5add6f95914a5a58b3f49bcdfec41c3b7",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-01533648-shincho-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=213&cy=0&cw=800&ch=800&exp=10800",
+      "date": "12/14(月) 6:04",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": 63
@@ -2419,7 +2419,7 @@
       "date": "12/14(月) 6:00",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 61
+      "hourlyPosts": 59
     },
     {
       "rank": 27,
@@ -2441,7 +2441,7 @@
       "date": "12/14(月) 6:00",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 57
+      "hourlyPosts": 55
     },
     {
       "rank": 29,
@@ -2467,6 +2467,17 @@
     },
     {
       "rank": 31,
+      "title": "麻央さん他界時は5歳...驚くほどの美少女に成長 「堀越麗禾」と「市川ぼたん」2つの顔を持つ15歳【徹子の部屋】",
+      "media": "よろず～ニュース",
+      "link": "https://news.yahoo.co.jp/articles/17b42b5b9e0c7d79d93133d11ebe1c87873a1cc2",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-11818216-yorozuns-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=423&ch=423&exp=10800",
+      "date": "12/14(月) 6:50",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 53
+    },
+    {
+      "rank": 32,
       "title": "【独自】海外視察中に「ピラミッド観光」福岡県議に新疑惑 なぜ？蔵内氏の知人も同行",
       "media": "テレビ朝日系（ANN）",
       "link": "https://news.yahoo.co.jp/articles/cfc87914660dfda3dc2a7c30e25d1b77a9ca7e6e",
@@ -2477,23 +2488,12 @@
       "hourlyPosts": 53
     },
     {
-      "rank": 32,
+      "rank": 33,
       "title": "なぜ表彰台独占なのに日本女子3人娘は日の丸を羽織えず？ ぬいぐるみ直撃、タイトすぎる日程…GPファイナル中国開催で起きた“異様な光景”「主催するに値しない」",
       "media": "THE DIGEST",
       "link": "https://news.yahoo.co.jp/articles/6b8a6668492dbbd01721ca7d28cc175aa05f8ce6",
       "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00010000-thedigest-000-6-view.jpg?pri=l&w=192&h=192&order=c2r&cx=237&cy=0&cw=960&ch=960&exp=10800",
       "date": "12/14(月) 4:11",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 53
-    },
-    {
-      "rank": 33,
-      "title": "麻央さん他界時は5歳...驚くほどの美少女に成長 「堀越麗禾」と「市川ぼたん」2つの顔を持つ15歳【徹子の部屋】",
-      "media": "よろず～ニュース",
-      "link": "https://news.yahoo.co.jp/articles/17b42b5b9e0c7d79d93133d11ebe1c87873a1cc2",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-11818216-yorozuns-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=423&ch=423&exp=10800",
-      "date": "12/14(月) 6:50",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": 52
@@ -2507,21 +2507,10 @@
       "date": "12/14(月) 6:03",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 51
+      "hourlyPosts": 52
     },
     {
       "rank": 35,
-      "title": "茨城県議選　3票差で落選の立民・玉造順一氏が支援者に陳謝「日頃の活動が不足していた」",
-      "media": "産経新聞",
-      "link": "https://news.yahoo.co.jp/articles/ba540448976e833053d2e100913cb6721aae1fd5",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000023-san-000-4-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=942&ch=942&exp=10800",
-      "date": "12/14(月) 7:13",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 49
-    },
-    {
-      "rank": 36,
       "title": "《KDDI社長が謝罪》モンゴル自然保護区53万haが“大炎上”　「魚を釣るため」と中国メディアがセンセーショナルに報じて…",
       "media": "文春オンライン",
       "link": "https://news.yahoo.co.jp/articles/1512fbb22ce9878ebfbf68bfa2763e3624590b7a",
@@ -2529,10 +2518,10 @@
       "date": "12/14(月) 6:12",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 49
+      "hourlyPosts": 50
     },
     {
-      "rank": 37,
+      "rank": 36,
       "title": "【全文】西野亮廣、相方梶原雄太に抗議声明発表「本件を極めて重大な問題と受け止めており…」",
       "media": "日刊スポーツ",
       "link": "https://news.yahoo.co.jp/articles/6b9eb968af7ba9aa5640c8a3b03d8ee2e93e73bb",
@@ -2540,7 +2529,18 @@
       "date": "12/13(日) 14:19",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 49
+      "hourlyPosts": 48
+    },
+    {
+      "rank": 37,
+      "title": "茨城県議選　3票差で落選の立民・玉造順一氏が支援者に陳謝「日頃の活動が不足していた」",
+      "media": "産経新聞",
+      "link": "https://news.yahoo.co.jp/articles/ba540448976e833053d2e100913cb6721aae1fd5",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000023-san-000-4-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=942&ch=942&exp=10800",
+      "date": "12/14(月) 7:13",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 48
     },
     {
       "rank": 38,
@@ -2555,14 +2555,14 @@
     },
     {
       "rank": 39,
-      "title": "乃木坂46・奥田いろは（21）が10歳上“2.5次元イケメン俳優”と真剣交際「ミュージカルで活躍、NHK大河にも…」",
-      "media": "文春オンライン",
-      "link": "https://news.yahoo.co.jp/articles/b00c2de7c7f26f47da0f69dbfa777db1fb2706fa",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261213-00094550-bunshun-000-4-view.jpg?pri=l&w=192&h=192&order=c2r&cx=318&cy=0&cw=1501&ch=1501&exp=10800",
-      "date": "12/13(日) 12:12",
+      "title": "『豊臣兄弟！』最終回で“まさかの演出”　ネットざわつく",
+      "media": "オリコン",
+      "link": "https://news.yahoo.co.jp/articles/1ba3d3e8d9abc10eee13bde5ccd5eedbf5d54c54",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261214-00000365-oric-000-1-view.jpg?pri=l&w=192&h=128&exp=10800",
+      "date": "12/14(月) 6:40",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 48
+      "hourlyPosts": 47
     },
     {
       "rank": 40,
@@ -2576,7 +2576,7 @@
       "hourlyPosts": 46
     }
   ],
-  "updatedAt": "2026-12-14T00:00:54.649371+00:00",
+  "updatedAt": "2026-12-14T00:03:34.791681+00:00",
   "sites": [
     {
       "id": "hachima",
