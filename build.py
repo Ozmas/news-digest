@@ -105,6 +105,8 @@ def strip_html(text):
     return text.strip()
 
 def parse_rss(xml_text, site):
+    # 先頭の空行やBOMがあるとXML宣言エラーになるため除去（はちま・俺的で発生）
+    xml_text = xml_text.lstrip("\ufeff \t\r\n")
     try:
         root = ET.fromstring(xml_text)
         # Strip all XML namespaces
