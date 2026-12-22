@@ -193,17 +193,21 @@ def parse_rss(xml_text, site):
 
     return items_data
 
+FETCH_STATUS = {}
+
 def fetch_site(site):
     url = site["rss"]
     req = urllib.request.Request(
         url,
         headers={
-            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)',
-            'Accept': 'application/rss+xml, application/rdf+xml, application/atom+xml, application/xml, text/xml, */*'
+            'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36',
+            'Accept': 'application/rss+xml, application/rdf+xml, application/atom+xml, application/xml, text/xml, */*',
+            'Accept-Language': 'ja,en;q=0.8',
         }
     )
     try:
-        with urllib.request.urlopen(req, timeout=10) as response:
+        with urllib.request.urlopen(req, timeout=15) as response:
+            status = response.status
             raw = response.read()
             xml_text = ""
             for enc in ["utf-8", "shift_jis", "euc-jp", "cp932"]:
@@ -215,9 +219,12 @@ def fetch_site(site):
             else:
                 xml_text = raw.decode("utf-8", errors="replace")
         articles = parse_rss(xml_text, site)
+        FETCH_STATUS[site["id"]] = f"HTTP {status}, {len(raw)} bytes, {len(articles)} articles" + (
+            "" if articles else f", head={xml_text[:150]!r}")
         print(f"[{site['id']}] OK: {len(articles)} articles")
         return articles
     except Exception as e:
+        FETCH_STATUS[site["id"]] = f"FAIL: {type(e).__name__}: {e}"
         print(f"[{site['id']}] FAIL: {e}")
         return []
 
@@ -304,6 +311,7 @@ def build():
         "articles": articles,
         "ranking": rankings["ranking"],
         "commentRanking": rankings["commentRanking"],
+        "fetchStatus": FETCH_STATUS,
         "updatedAt": datetime.now(timezone.utc).isoformat(),
         "sites": [
             {k: v for k, v in s.items() if k != "rss"}
