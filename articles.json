@@ -28,6 +28,19 @@
       "thumbnail": "https://livedoor.blogimg.jp/jin115/imgs/e/5/e51d3c44.jpg"
     },
     {
+      "siteId": "hachima",
+      "siteName": "はちま起稿",
+      "siteShortName": "はちま",
+      "siteColor": "#f472b6",
+      "siteGradient": "linear-gradient(135deg, #f472b6, #fb923c)",
+      "siteBgAlpha": "rgba(244, 114, 182, 0.12)",
+      "title": "【悲報】日本企業の飲み会文化、世界中から冷笑されてしまうｗｗｗｗｗ　お前らの想像の200倍以上ボロクソｗｗｗｗｗ",
+      "description": "続きを読む",
+      "link": "http://blog.esuteru.com/archives/10596507.html",
+      "pubDate": "2026-12-22T13:00:01+09:00",
+      "thumbnail": "https://livedoor.blogimg.jp/hatima/imgs/6/5/650c0041.jpg"
+    },
+    {
       "siteId": "rocketnews",
       "siteName": "ロケットニュース24",
       "siteShortName": "ロケニュー",
@@ -663,19 +676,6 @@
       "link": "https://jin115.com/archives/52464670.html",
       "pubDate": "2026-12-22T01:00:44+09:00",
       "thumbnail": "https://livedoor.blogimg.jp/jin115/imgs/2/d/2d5a2db0.jpg"
-    },
-    {
-      "siteId": "hachima",
-      "siteName": "はちま起稿",
-      "siteShortName": "はちま",
-      "siteColor": "#f472b6",
-      "siteGradient": "linear-gradient(135deg, #f472b6, #fb923c)",
-      "siteBgAlpha": "rgba(244, 114, 182, 0.12)",
-      "title": "【地獄】個人開発者「ﾊｧﾊｧ…5年かけてレースゲーム作ったよ！」 AI利用者「お前のゲーム20分で作れたわ。人生5年間無駄したな」罵倒が殺到し、開発者は引退を決意",
-      "description": "続きを読む",
-      "link": "http://blog.esuteru.com/archives/10596411.html",
-      "pubDate": "2026-12-22T00:10:43+09:00",
-      "thumbnail": "https://livedoor.blogimg.jp/hatima/imgs/0/a/0adf184d.jpg"
     },
     {
       "siteId": "jin",
@@ -1695,28 +1695,17 @@
   "ranking": [
     {
       "rank": 1,
-      "title": "松本人志「ウソやろ？」M－1最終決戦に残れなかったコンビの実名挙げ「悪くなかった」繰り返す",
-      "media": "日刊スポーツ",
-      "link": "https://news.yahoo.co.jp/articles/ce2fa790f3fe50b5c709d9840b708fdcb19ecdfc",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cA4NzNcHPHfBjuZau5Vm5aLtPO8oyW2t_xJFUF2g0CBGD0crrgIfD_Qn2HfYjYjv3LGJCblohJnIJsjqEk5aNcTbye-qokaNndkEq4pVqL2Cx1k2fOOu9Fflv8pxNil7r51CBZHSBhiOjAnL_PjrVLf-Wcr8gwGLvdEZAtMx6EC6uAYq8QK7jjNC78doDq2Wvm_sTjc-11QfqOKGyZZZ4qvZ4i9fheAIrQsXK-NSAgtslD_sQQQUCTj0yyuK84XFxf5jtZ1h6qtDoGDjhZTMLkg==",
-      "date": "12/22(火) 9:38",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 2,
       "title": "退室する小泉大臣に記者が大声で「ご自身がメール読んだんですか？ 怠慢じゃないですか？」 8秒間で4問ぶつけた瞬間",
       "media": "ABEMA TIMES",
       "link": "https://news.yahoo.co.jp/articles/a962871c4ec6b50609b22a73708c88ef98b97cd6",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWQgTpE3UdDcRbivKugH9aeYOVqzhyYxFtyylMG59mZf2GaSjsNOWxufyJaD43TrQUNMWkPA24sMCrGyUkCGAnenuAM_leV8sxDQQYVWtuzuE_7zF7zc3TDkbJdFkBxs233Qv4QZcFrbTIuk2YlTIkMjGi_4p6sNLDCw8wxZNh6sYIAFNCyN6QFdZNuK7dgaHEFVxoVPH2BwaIgzKUd_Ikp7ZagTyK7YP2LHS4FCcEGQDKX_kLfg7Te1Y9_17rxTFRw==",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWQgTpE3UdDcRbivKugH9aea7lcf-94DMWc0kE1qEAP2-Du3ajcH4VUf_kWY5rsa_r-_cq35KdCQkQShax6pCSQcoEasQjiylWZ09YpjdRDmqsjfoTzbSSuP-CHRNAF6CDby0Cn5HceeC9Gm4dKcrbZfyziHxrlTjaXM5VV_sXB329jEjR3WuStNMeDmBi3-r9AMZxtmEsn2G4gl58Ci4yl-uQFoSF3iFiqukgN7pEKsoFW7D6Ni0ZKtxBsjoBy_WOQ==",
       "date": "12/22(火) 11:36",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": null
     },
     {
-      "rank": 3,
+      "rank": 2,
       "title": "20年前、亡き母が買ってくれたユニクロ商品→捨てようと店舗へ行くと、店員に止められ……　280万表示の“神対応”に「お値段以上のサービス」投稿者に話を聞いた",
       "media": "ねとらぼ",
       "link": "https://news.yahoo.co.jp/articles/3365f3e529df9e5c94a1cbe1325c00801fec8f89",
@@ -1727,29 +1716,18 @@
       "hourlyPosts": null
     },
     {
+      "rank": 3,
+      "title": "松本人志「ウソやろ？」M－1最終決戦に残れなかったコンビの実名挙げ「悪くなかった」繰り返す",
+      "media": "日刊スポーツ",
+      "link": "https://news.yahoo.co.jp/articles/ce2fa790f3fe50b5c709d9840b708fdcb19ecdfc",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cA4NzNcHPHfBjuZau5Vm5aLtPO8oyW2t_xJFUF2g0CBGD0crrgIfD_Qn2HfYjYjv3LGJCblohJnIJsjqEk5aNcTbye-qokaNndkEq4pVqL2Cx1k2fOOu9Fflv8pxNil7r51CBZHSBhiOjAnL_PjrVLf-Wcr8gwGLvdEZAtMx6EC6uAYq8QK7jjNC78doDq2Wvm_sTjc-11QfqOKGyZZZ4qvZ4i9fheAIrQsXK-NSAgtslD_sQQQUCTj0yyuK84XFxf5jtZ1h6qtDoGDjhZTMLkg==",
+      "date": "12/22(火) 9:38",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
       "rank": 4,
-      "title": "学生で100万円超えも!?「痛バ」に「スピ活」…いくら使った?「今年の推し活」【THE TIME,】",
-      "media": "TBS NEWS DIG Powered by JNN",
-      "link": "https://news.yahoo.co.jp/articles/a6a7e15ef3ed1aecc31b1bf3ff858d4a065d4486",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cOc2xs8Id--R35I6STUHZnU9moQtNp4ml4V_U1H0l3FkF-0lBk8jm6QL1_-1TmNoPg60oEe2rW7lpWv9PJ6WteiBVuggRNLx6IbXFik4XkBcQa3PIde9AUiRNyxo7HhTfgQ9A1PV2ZvGv9g53uCteLst0ykMxPd9kpbzqKnmsEWteKNpgSGCL557jfB3XPysXhd39LfoC1SY-FgLk5erWe5RBfWUyq8alfh7_ifwRq2VWumY6cypTytGAGXe9lSX5ZCnUOlnkiF4d37G4wT9zvw==",
-      "date": "12/22(火) 10:00",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 5,
-      "title": "社長を無視して“5100円の叙々苑弁当”を買った部下→フタを開けると……　「ヤバすぎる」「絶対に手は出せない」",
-      "media": "ねとらぼ",
-      "link": "https://news.yahoo.co.jp/articles/e83b72361134f60cce981c31e150d82b4a8eff59",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWfp2B_VLoxmVJ_6WF1R_R7f0pv5leY-A7CeJ1egd-YmkkH82gBb3MC2kICjoKxHjobt8drEJjipjrH-dKZGSd5XPg6WsqjQkYcBVOL44AqV-PH6vRd4lz3PHG-foFPhowdTP-amAYNfext6s3xBcRcr1qa6KfOo4cpYIqyYbvGbWOJrtfIM_WQ1N5QyMlV4Jz8MTFpKcveyGWuOLf5xKeRrBcuRV3JoMdvOXVgLhdiNVOnpi4UDYxqrkBi7V3KixZQ==",
-      "date": "12/22(火) 9:45",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 6,
       "title": "森下翔太もポスティング容認を要求か　優勝旅行を辞退しオフ返上の野球漬けの裏に何が…　鬼筆のトラ漫遊記",
       "media": "産経新聞",
       "link": "https://news.yahoo.co.jp/articles/bcfebce751d6333d6e2f1c0245760e76f089855b",
@@ -1760,7 +1738,7 @@
       "hourlyPosts": null
     },
     {
-      "rank": 7,
+      "rank": 5,
       "title": "「若い人は立って！」優先席の女性を一方的に責めるおじさん。助けに入った“おばあさん”の強烈なひと言で形勢逆転",
       "media": "女子SPA！",
       "link": "https://news.yahoo.co.jp/articles/bdbf46d9cba34d96d5bcf548b2c66fe5f6647494",
@@ -1771,7 +1749,7 @@
       "hourlyPosts": null
     },
     {
-      "rank": 8,
+      "rank": 6,
       "title": "“顔の施術写真が話題”矢口真里（43）、激変した姿に「え!誰?」「別人」「20代に見える」など驚きの声",
       "media": "ABEMA TIMES",
       "link": "https://news.yahoo.co.jp/articles/8b9ac261888c3ae855cdd1daf45169b617dc86c1",
@@ -1782,117 +1760,40 @@
       "hourlyPosts": null
     },
     {
+      "rank": 7,
+      "title": "学生で100万円超えも!?「痛バ」に「スピ活」…いくら使った?「今年の推し活」【THE TIME,】",
+      "media": "TBS NEWS DIG Powered by JNN",
+      "link": "https://news.yahoo.co.jp/articles/a6a7e15ef3ed1aecc31b1bf3ff858d4a065d4486",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cOc2xs8Id--R35I6STUHZnU9moQtNp4ml4V_U1H0l3FkF-0lBk8jm6QL1_-1TmNoPg60oEe2rW7lpWv9PJ6WteiBVuggRNLx6IbXFik4XkBcQa3PIde9AUiRNyxo7HhTfgQ9A1PV2ZvGv9g53uCteLst0ykMxPd9kpbzqKnmsEWteKNpgSGCL557jfB3XPysXhd39LfoC1SY-FgLk5erWe5RBfWUyq8alfh7_ifwRq2VWumY6cypTytGAGXe9lSX5ZCnUOlnkiF4d37G4wT9zvw==",
+      "date": "12/22(火) 10:00",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 8,
+      "title": "社長を無視して“5100円の叙々苑弁当”を買った部下→フタを開けると……　「ヤバすぎる」「絶対に手は出せない」",
+      "media": "ねとらぼ",
+      "link": "https://news.yahoo.co.jp/articles/e83b72361134f60cce981c31e150d82b4a8eff59",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWfp2B_VLoxmVJ_6WF1R_R7f0pv5leY-A7CeJ1egd-YmkkH82gBb3MC2kICjoKxHjobt8drEJjipjrH-dKZGSd5XPg6WsqjQkYcBVOL44AqV-PH6vRd4lz3PHG-foFPhowdTP-amAYNfext6s3xBcRcr1qa6KfOo4cpYIqyYbvGbWOJrtfIM_WQ1N5QyMlV4Jz8MTFpKcveyGWuOLf5xKeRrBcuRV3JoMdvOXVgLhdiNVOnpi4UDYxqrkBi7V3KixZQ==",
+      "date": "12/22(火) 9:45",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
       "rank": 9,
-      "title": "河野太郎氏「私はブチ切れて」防衛相としての経験明かす　小泉防衛相の自衛官死スルーの原因にメール報告と指摘",
-      "media": "J-CASTニュース",
-      "link": "https://news.yahoo.co.jp/articles/cfbf5f4379c1a102abfcc7dece3416db49b63cbb",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7qOKQ36qK7Fb3kBim8x6Sm-IZjoNdpcIErSPqo_oQn1sau4yh9RBljeR43QEmw0AumIlW75ZkBlAGxBtDcFGyGzaPA21y905WTs4k7WjUp0he-QXwLTqOyWhmekd7mkp4MKYq6eprMvhQY4Mu_DspNAOe4X82ZU2UqTKKjjNCR68fPM480ECNYHFLxw-VP2_hBahn_uczpk3cIWfuRCW2C6Az-IKUcGdjXXNH_zyWteq",
-      "date": "12/22(火) 7:30",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 10,
-      "title": "「なにこれ、なんでこんなにきれいなの!!」18歳フィギュア女子選手の最新ショットに注目 「普段のメイク姿もいいね」",
-      "media": "CoCoKARAnext",
-      "link": "https://news.yahoo.co.jp/articles/f9a1b6a5dd9399cf9d65f1cbc0b610338cd263e7",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449c2_HI8uE5M4zLS6V4Spn8duq24F0g-9qEqPZTf-ftlNlZZb1CPC96qV2b7dWHAi4rIiQJvLbixAEYDKI9ptG5tzn_QsQ_TMPiIelKqt56uVTQ5TRvlQMvy3T-2b3JBxp9DlHsDvigxFHCa2llEBq5miLf-lK7h4CiOS93LgzNloRp6mWvuksD5ewt6Lj5RUH3LdhL1Scn8b5MvD-EDFOcuXoFNkUhEfqittlcVhdKhsamgsPYEPr4yU93N234uiVePJUM8xlIffQJY1MXlDASxg==",
-      "date": "12/21(月) 23:22",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 11,
-      "title": "夫は１４歳下のイケメン俳優…新婚の４６歳女優、膝丈白ワンピ姿披露！「天使ですか？」「美しすぎます」の声…伊藤歩",
-      "media": "スポーツ報知",
-      "link": "https://news.yahoo.co.jp/articles/3f84f5699e8dc6a6c2aa8195b269dd98e914209e",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWVUuJuHScZKNW_JNXZlfFNm-RYZasP59N7UI4ZL67_0uTrp1GCogtRvfozTGbdnca_LkzA6lnOZrH6OAh5SD39DoXBqAqKO1HurlOHXf8ixTH_EmjkSnpZPLu7AfSVmUAmJ2aXJj01NfX4HvT3_E0gcwLkwrlGjQX7Xpks3lpHEFByQjTxkvIozVkTPTCD9pRWje56urVWxIJpS6iJespHGGZCRLWOkrpiDaaB64D-3G",
-      "date": "12/22(火) 7:38",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 12,
-      "title": "知的なインテリ女優も73歳　2人のイケメン息子は俳優に　写真家の夫との生活も語る【徹子の部屋】",
-      "media": "よろず～ニュース",
-      "link": "https://news.yahoo.co.jp/articles/6519c6db6e6e75ba8e9124fa861fb6ba6d7d3506",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWUl3DpwbyYQu91iGxapJChA4W3QQG5QXEN50-Q4oG2fSFY3gi_mnIG9gNhu81zYHiXY7brurvldizGjVTrDrlzktXf_xa-v54eSP_BI4B3ogswHsFd4jaVq0QZdHpY83Iz3yphsN3gqxmxfGIQhveMj9a7Ihu3EUZbr9kK7jiq2wWbCDkumfe78ZZLbquyhi3r_KOtKFMG29SDjsKtPsza2tboDd4wkuPI9Govq5W8JSVNwbW7ab5B_BfTMyu0OfPw==",
-      "date": "12/22(火) 6:50",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 13,
-      "title": "【東京首都圏】週末また雪か...東京・神奈川・千葉・埼玉・茨城など27日（日）にかけて関東甲信地方3時間ごとの雪と雨のシミュレーション",
-      "media": "RSK山陽放送",
-      "link": "https://news.yahoo.co.jp/articles/fcc82935315cc403d49c57d41d79c6013ba5662a",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cOc2xs8Id--R35I6STUHZnVl5cVhRSjwdV06e4wCFMnRGgD0uKOgHyx16CEdzqFvu1YIbL1usl5ubmNvSWtN-1IwtjB-mPDdy9vN-_I10hOEGdqpS7KvYDKEKtIrB-LxNWeG_nghfHXXORfc2EM8oENV3sMFxdmo7F3GGnxX2TwCQ5hvSFS_f_ZW-vgBXia-qVPlpBDMTn5mQHhinKmgsjxIxqwjLm1GaBNSgknP_T03DUICwtEk_Z-MI-1wPh2bPX9QJkQmJHRB4zdFpEcXg7A==",
-      "date": "12/22(火) 7:43",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 14,
       "title": "野球部監督の高校講師が監督控室で知人女性と性行為、停職４か月…県教委「女性は成人で学校関係者かは明かせない」",
       "media": "読売新聞オンライン",
       "link": "https://news.yahoo.co.jp/articles/bc67a1da3362c070d7c1ed382741bd5d347c66de",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7kTIFisbBJN3Qr_1TxEX99KMw0J17weg1dWtesBzlXHHWkzUmeI9GZC-KcQbjfsGcGvVudstX_WCkpQ5mPT-EhHZi5S0vKiZZK4M-PfIg3_DkuWUt63zp_EvWzzlvj53zxcgnEUAhjTEPwJzi_JmjCZe9RbY-eMrFK-xI0mHrFrNIsl8fUAl05_QHP1Qf0vSI1plO8SApQk4QkW4t79y3QgK1FPOF7WP_YECUznCnE40cG_XHKxLEs6bt2Kfmi7wcg==",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7kTIFisbBJN3Qr_1TxEX99L2lc97HhzKWA-18lRxILcIXHuGjwWQFlU5NkCtYThv-xT41i55wFXGfT6DG13TlAzut6zXmIQHtxSE-mLSjuz7m-pj2KZAzEQAhVFHAPnYCKFUwpimeJuh0pfM3sFxqz9c5ycSSAgk3N5b4wcdAtQ6ZbHeSX9BuwWxoWfRBAtiS7d-6jflZbb9qM_xPkuX8AHhkZycnQ73TwyGtyipfPDYT6QNiWdxXfhTbleRzPFHkg==",
       "date": "12/22(火) 11:36",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": null
     },
     {
-      "rank": 15,
-      "title": "キンコン西野、クラファン支援者へ謝罪　団体が突然の代表交代、溝口勇児氏が会長に　支援者困惑",
-      "media": "スポニチアネックス",
-      "link": "https://news.yahoo.co.jp/articles/2779bf8d40d700973ade18de5e635e8cf59b2a75",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7rQ_IA6Q0sAiDij9PBoGs0T86q2TEp_to1zgsSJXYeEQk2aHGgnz18DaSIxuAhC_i2UNXbdxlMIyipK7xQDw696CIEcAEem9HuUFLg4nQF15IgEXN8FWcMubEqHa6HEQMlSC1uZ-_MracdnZLZyZTB321YLh0uhWe4AHlnod0cIuF2ezMzz9AJ4Hq8nCz3HSGraP0AdtZLBieXAWniq4Qp6w-50HkK3MAMiyXYxs0zsvuXalXo1TpnTa24LU0_9Wew==",
-      "date": "12/22(火) 9:20",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 16,
-      "title": "「ラブブ」ブームのあっけない終幕　「ポップマート」売上高ほぼ半減、転売市場では定価の7分の1で取引も",
-      "media": "J-CASTニュース",
-      "link": "https://news.yahoo.co.jp/articles/82461ca7794736cf9af83d2e9784a2d2dd610a5a",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7j7g-Fd6f5Botl38uwh0qiAtD6ma65mTDUId2NuhnPrshK7U0XnUuPNRbdS5FNz3EMMawughJgAOiouIMZTbqBWVv52VoTbqwcaKjf2vxhllu3c50UkXHnjncfVHJJVBMYkRpE9YIT-yEY-SXK7lzhMm0mMR3HvmtW2PqS_4gRzhaHUibMEDGbA0OK50gJg_IPoubFAgG25aFHrGrA-geuZvmFKtU5ySBLTSXpGVvTUy",
-      "date": "12/22(火) 11:30",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 17,
-      "title": "居酒屋の電話で…客「40人入れますか？あ、あと…昼間はありがとうございました」⇒相手の“正体”に、居酒屋店主びっくり「わらしべ長者の現代版みたい」",
-      "media": "ほ・とせなNEWS",
-      "link": "https://news.yahoo.co.jp/articles/848783efcfcae294a70db0f39d22c3581bcc8979",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWX7Skvj7lGiosxDG5-fro_O8uOnMU7Zjhoo2rGlbVEC9UD_oV1T2PIm64utXrLa_SZSkQfhDfQ1YoD7sxZVJO1AqD3iltk_3Fx5tEB226IbHYCvZnka3BX6pIMTg-Wd_HC3ajr4CMEakMWyhUo2MxU2TA0Gmq43nOIuUDKpSKf93s3YcLtcZS_l9t8YELmZ6p8F14L-lvo6_NzKzuu6TbD7KLuaUcGdvHf11UTLjf-9uiadan6VbqoOjAIMp9S7uGg==",
-      "date": "12/22(火) 9:55",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 18,
-      "title": "【詳しく】ワンヘルスで感情あらわに…“ドン”蔵内氏の証人尋問　「記憶にない」回答も目立つ　金銭授受は重ねて否定　福岡県議会の百条委員会",
-      "media": "TNCテレビ西日本",
-      "link": "https://news.yahoo.co.jp/articles/049e9717a83948aa0afd424d2bf3ca761a9edc46",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449c7r1BzJyOhS8XKPeiiRdBUweKy14-7DL0AQK-MCIvgzEdp1oIHxBDstqiBxyh7zvrA-iKoSiiLs6dDRPK4s8imJx5yzI-V208Zsqpx0zEN5SXKTtE9RIG2Pi98B-R3izcwDB5LJYIRovvFtd0mTFZR4kjBFu3GVxeo6_bm7lSz_Bi1ZRInmTG1bv56-GVlhjc3IWJqaaFsJVlkbrrXJPQWZ-B0ISLT8a7Q4NYyMFgttAPXGPE2tL3i81GuMiu69OlxTcDWu0QLquSHn3XoYgcvQ==",
-      "date": "12/22(火) 5:00",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 19,
+      "rank": 10,
       "title": "礼二がＭ-１グランプリの“総括”で放った一言にネット震える「真顔で…」「意味こめてる」「間違いなく」",
       "media": "スポーツ報知",
       "link": "https://news.yahoo.co.jp/articles/09d4eb3aadde7274a3449496acdbe65d42eae0c4",
@@ -1903,139 +1804,40 @@
       "hourlyPosts": null
     },
     {
-      "rank": 20,
-      "title": "ミキ亜生「M-1は漫才の大会」と“不満”　6位に納得いかず「お客さんのウケとかじゃなくて」",
-      "media": "ENCOUNT",
-      "link": "https://news.yahoo.co.jp/articles/b64971da4c0deee6cbc4daf809e4037ef84c29fe",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449c2_HI8uE5M4zLS6V4Spn8dsCYeZgb4ffERHfy3NBmHDnlG2jyTO67obDhA3sUWnkGBQ4oJKlQaLlcFvpLF0RkSNTylalMq_sEdTQhLMaqfxOveM-yHuaJ8Sck0zf62_4-2cbVrkesjQLabUIfP5xqPG84adXVjLelk2LWruX4aTolw_JzU8FgS99HWnndARttpTNgMwCKhJWz0Yqc_D_TjzIn7gmiZlC4sX2KGhzRTd9Ozvbob_4FtzwdY0Kj8FcFYDYDn3mq7-3TDI-wc3l8lw==",
-      "date": "12/21(月) 20:16",
+      "rank": 11,
+      "title": "河野太郎氏「私はブチ切れて」防衛相としての経験明かす　小泉防衛相の自衛官死スルーの原因にメール報告と指摘",
+      "media": "J-CASTニュース",
+      "link": "https://news.yahoo.co.jp/articles/cfbf5f4379c1a102abfcc7dece3416db49b63cbb",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7qOKQ36qK7Fb3kBim8x6Sm-IZjoNdpcIErSPqo_oQn1sau4yh9RBljeR43QEmw0AumIlW75ZkBlAGxBtDcFGyGzaPA21y905WTs4k7WjUp0he-QXwLTqOyWhmekd7mkp4MKYq6eprMvhQY4Mu_DspNAOe4X82ZU2UqTKKjjNCR68fPM480ECNYHFLxw-VP2_hBahn_uczpk3cIWfuRCW2C6Az-IKUcGdjXXNH_zyWteq",
+      "date": "12/22(火) 7:30",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": null
     },
     {
-      "rank": 21,
-      "title": "織田翔希、1か月遅れで巨人施設訪問　極寒1度も笑顔で視察…報道陣50人殺到",
-      "media": "Full-Count",
-      "link": "https://news.yahoo.co.jp/articles/c73d8e9a1ad96613c1eadce4a892c2317a7317bb",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7vjh1d83WAEVZmZoE0njE9NH33Le689wOyn5PpSXGYI2oRL1oZaA91iYYNkrsMm8vXs4wmVPo8j6oDeIICIWZYbysltNjL0kVsBEwrakavggl-FibV3ILCeHkCNgu3FJosZECiW-HeU4G4B6-QIC1hwumBmlp3Avu5sAUvRVt57HXx2aKz5H0U95Ubc-MLNJBiKP1cUST394BcxZTjldPQ83Zrjp74w_sBg2PPcpcnEfJUmq2WKfaWRutP-BKs7J1w==",
-      "date": "12/22(火) 10:07",
+      "rank": 12,
+      "title": "「ラブブ」ブームのあっけない終幕　「ポップマート」売上高ほぼ半減、転売市場では定価の7分の1で取引も",
+      "media": "J-CASTニュース",
+      "link": "https://news.yahoo.co.jp/articles/82461ca7794736cf9af83d2e9784a2d2dd610a5a",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7j7g-Fd6f5Botl38uwh0qiAfLkngeUa8QI0j9-1HsWrp-dFuM0mlLjPdTzmhtPB561M2MoWCLctt-kj9dz3NNL1v4Ur8UlVHMVTzbanLYzYYGWGfjQSVk0ix7Pa-Rscne7iH9c3v-UxmG1r2mRpLhMrt9N9C9uEAJtx5y885_8ozHIXfNh2H6RB1r2Cp2zOUC7p7kj0qrQBkXO7WNq-_TkPpfvRetSQ0aLAMCv2nFest",
+      "date": "12/22(火) 11:30",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": null
     },
     {
-      "rank": 22,
-      "title": "上田綺世　フランスでもゴール量産に「プレミア移籍のウワサ」「１シーズンでいなくなる？」",
-      "media": "東スポWEB",
-      "link": "https://news.yahoo.co.jp/articles/2f8fa40ff3421d7b0d588c856c633cba12d6598e",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7vPsZmi0QExJ9xcOunmvmqJpDnHDO_n1VUkUJju1FR480yLxhCqL59-TvQwUv64SvkbBPq_wHqdfLdUwat1mNZ0aF3ugviOCFq2GNm7GAl_pcWrzaSexUmIYnh9E3EEgtbXbdKU3rzbZAFapQjJvac2CYi6UuYxDJSimUmDJF3H9p9SoAI_O0rU4tpswfRyNG3oggoFEsiCiEO5EazCAhKdepN4pZmLgNDkNCUlWMRnMvttQ_S0Y8VETrqYmPTJgfQ==",
-      "date": "12/22(火) 9:00",
+      "rank": 13,
+      "title": "「なにこれ、なんでこんなにきれいなの!!」18歳フィギュア女子選手の最新ショットに注目 「普段のメイク姿もいいね」",
+      "media": "CoCoKARAnext",
+      "link": "https://news.yahoo.co.jp/articles/f9a1b6a5dd9399cf9d65f1cbc0b610338cd263e7",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449c2_HI8uE5M4zLS6V4Spn8duq24F0g-9qEqPZTf-ftlNlZZb1CPC96qV2b7dWHAi4rIiQJvLbixAEYDKI9ptG5tzn_QsQ_TMPiIelKqt56uVTQ5TRvlQMvy3T-2b3JBxp9DlHsDvigxFHCa2llEBq5miLf-lK7h4CiOS93LgzNloRp6mWvuksD5ewt6Lj5RUH3LdhL1Scn8b5MvD-EDFOcuXoFNkUhEfqittlcVhdKhsamgsPYEPr4yU93N234uiVePJUM8xlIffQJY1MXlDASxg==",
+      "date": "12/21(月) 23:22",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": null
     },
     {
-      "rank": 23,
-      "title": "「着物で入学式に行ったら笑われました」“当日の姿“が「笑うなんて下品」「羽織ない方が」と875万表示　話を聞いた",
-      "media": "ねとらぼ",
-      "link": "https://news.yahoo.co.jp/articles/68cd684de6cff16963ffb037438d80218299dba4",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWXPKQ7nN1RNo9HG_nngf4Wjs4ModBnSDgiLmjh-9xhC13YwV8KDAhV-IrZbdurwHQia8enWganfo6YV7f0tEzmd_8YOvI1S7tJhN8myTidBYhzbX_NhcFtnQL2JO0uuENdfya-wrqFNZ5xykkqOGqMmLEDg1jOKEUmxn6RPyAsIp_ZeNCSRXNPUhbrYKIsaUgYIsVMAvt59V0MPie_63Umgi8rKaqTGb8pvzTArcP71JVwsci1c4aXPO8e9IxGz5GQ==",
-      "date": "12/22(火) 7:00",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 24,
-      "title": "５０歳代で転職「過去の実績はどうでもいい」ギャップに愕然、半年で辞める人も…「国が違う」くらい異なる大手と中小",
-      "media": "読売新聞オンライン",
-      "link": "https://news.yahoo.co.jp/articles/edbcbb59c9e2398dd26a557b35c08c3c653afd5a",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449c2_HI8uE5M4zLS6V4Spn8djDghiV3swMqPcxzAdqCKnXWRt6mQ6gX24Z70J08b6h2TGDQ_oFid1oAPTnedfDoOvyayhUh28O6Q5-d9SCVjdf0gwp7m2SpdrUTr_i9Er9mA9Ss-txTSVy9DK45XzogSvf7WVNtJJjnrH6thoVXbUC-Wm3YcyRYIRv3wGHKfXnzLnnMLkRYGrO8r4E3e0QhLC1t9b7qhkz3T1-5mdaEhWQFh-8PKVukiPaSby4b76Soyeqy078JmO_u4c1_ySRUMA==",
-      "date": "12/22(火) 11:05",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 25,
-      "title": "『南田南』弟役にネットざわつく「何者!?」「有名な俳優さん？」「めちゃくちゃイケメン」",
-      "media": "ENCOUNT",
-      "link": "https://news.yahoo.co.jp/articles/71c5a0cd6d04acc4bf33cacef81b31a38b3bd533",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7gpC11v9aktpUgrJKe-0RoC_JaVbfAclxnmtiveA-wS_XyLFskEbmbvMEagRpKTiX9HqLclGQC3keyjA3u90eSDeMur2yUxP1T0tIAxdnIPtAc4zG6pt2t0QKPdcmOCyrks9vqq2eCLnSvgYBNyxuYYKe-ZpxD4AEsdeKIlJVtOLBWPKa0fnWXtVdc_i9_eYuOXmXItHz8lUJXK5j9fp7aAcZYoY62muEKdcWxQSNHZq8NLciotSgkLa4RxvpT4nUw==",
-      "date": "12/22(火) 10:32",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 26,
-      "title": "陸上幕僚長に記者「あまりにもお粗末」「“捜査に協力しておけ”と言えばトップが務まるという意思でいたのか？」 報道まで衛生科隊員の目撃把握せず",
-      "media": "ABEMA TIMES",
-      "link": "https://news.yahoo.co.jp/articles/53ad5f7ebaea04ba1068cbd22135fb866e059f80",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cGorFQDJ78AmuDsXZstwEDUCLDmXBhEI4wbFpfxNesM6T8ehURqpV77NGDyeIY_HWjowXL9l6IatwsNBv2MQwg6NHclSDaB3PSwIrrOAkoJiCuWNveD1kJ_GUINgS-lpgMLOw7LFSUlXnhzs_6uAtnN0zB1ya-TgoUPudAHGbvKet9AFUsahysxDSzEJmqQrFB_pjjdNhC2St8tKJJa6JpgZvuxdf55av5pMz98cJlfdSsQdcew3XhA-AqWOvarFP4fhRwQAJKig1nV-yrd33Bw==",
-      "date": "12/21(月) 18:18",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 27,
-      "title": "加藤茶　大物と再会！83歳＆79歳の超豪華2S　妻・綾菜が公開「鼻水拭いてくれました」ほのぼのSも",
-      "media": "スポニチアネックス",
-      "link": "https://news.yahoo.co.jp/articles/949ffe0f87c5796670b0708b659d46ebacef99a2",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7hHR5hT3Ld5AitUndt5SCdCnN5xhkkNEddaSK38RyzYIZLnPU5Niz9kQz1FAU31X9WMXLzkeXqTGK88qVxnTbWRoUoty4kVAYDuoCBJcar_cop1WVQkhXrdWHsgGbhyL7tRIEYACxm77_1anwCnxEdHdDnBEqqBGgneQC8cbLrqgWQSeKqf3ex6eKuly4DlwV6EPfAsJypJx2S7HeYmZUt-hR516te4aGSmxstwsyssC0YMIo_SD00ft5YQvyOI_dg==",
-      "date": "12/22(火) 9:30",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 28,
-      "title": "「誰かに似てる…」Ｍ-１王者の金髪「べーやん」の顔に見覚え！「激似」の人物が判明「めっちゃわかる！」「輪郭とか目とか」「若い頃に」",
-      "media": "スポーツ報知",
-      "link": "https://news.yahoo.co.jp/articles/3c6177a7b00ca5277e92827fdbb4677235a81173",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWend-IDLRWR4Od-MsdWsgq6D29R-PisbIRt0soWn_QMY2mZ2cynNd7zgZgTSkoZU6PkxRvAyqj4KqdeKgT-ZaSy3bby9OKTq_iGGyYPJw8431TXrZZH3_DjztVbcyP34TcLo7ekEFpXGqFcbXeUG0NBSOqys_geqIFVpFaw2VohTVzkhMY1lvXh465SAd1uPrdV-Rqs8WxaN5v3xEmZUFeoUwwrxVPVbjJmO5GtxSk3m",
-      "date": "12/22(火) 11:20",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 29,
-      "title": "織田翔希が告白「まったくレベルが通用しない」　巨人入団前…味わった“挫折”、プロで待つライバル",
-      "media": "Full-Count",
-      "link": "https://news.yahoo.co.jp/articles/99ce64d9faba477620d413fda7033fcc8926a502",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7jDQGoKAme3UQLcpQD5lli_m_h2JyokgkWbsBHPyOHNao6tdtDyWMC8YmCCpEkiDCMUKcHpEwLRZfQVBjuqcqRLeQDzCOyJV3AX3rC_PhvhJAw-4l6YwxRD1kPFcAKYd0Vd0GvALP8yS6IyiiRrpaYeJ_qDzssKfmYuLB29uTzG_o_G0ng-nE9iHDaspTNWHnTWkW6SqXz6IzxVSejbceavKRatuOf8fvFpUO32L8bwUAXrY_YCcwtYLTP2SlAUn8w==",
-      "date": "12/22(火) 11:34",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 30,
-      "title": "巨人ジュニアで“満場一致”の大抜擢　父は元ドラ1…小6で球速120キロを投げる秘訣",
-      "media": "Full-Count",
-      "link": "https://news.yahoo.co.jp/articles/d572be6dec3c983451463ab07767449b94e9d4e6",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7kfXCl__3syzDvS5Fxgfh1fRKGsso5wnP9ma8KR5E7JzFgZjZSVck-cE012Sda4maavKjf8sBdO5J4aLWCPlUv9Y0l8HVw51tzuKCJ8sYyAcwPN3KfoJ2TZpGm6w8SChoBinDOzm--DB5zpssfDSF87VvjR8W15vWkzYAwc8eTdgeXUue2g2Rs2CUgnSTcpdqLWyx0IrXQnLGoC_seTYrVm2wWIqzwMRBpAjcPIwo8011h7XnL83NbtOSwPnEvdJtA==",
-      "date": "12/22(火) 7:05",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 31,
-      "title": "【速報】“ハワイ視察でゴルフ”…議員辞職願を提出　秋田章二県議と松尾統章県議　福岡県議会の海外視察問題",
-      "media": "TNCテレビ西日本",
-      "link": "https://news.yahoo.co.jp/articles/84983d2c9857375bb2f31310842974d7ad96c4cb",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449c7r1BzJyOhS8XKPeiiRdBUzHNGfaUMa5W154vIz1j7b-gNRQ5fDCuun7vEuCe8jgJXKrVKc5Xe5RwCsoBni7mpnB2tk3nxSnK1Ub0KGUD7kcFt12ijTuCehQD-SB9OCJeJwvTLpV5YkgZsM_q3YSeyIoPIyIr0TuVA16cGpD2t5AsAZF0FBzEAxUjTjMpbc_HSt_QrRVJI9grZbVA4b0bW73Xl1i4RIgu8g1xyV-9TuU0WbU5zV8U588Iys1TNVenrCd5eZfyP4-2avau6Al7ag==",
-      "date": "12/22(火) 9:52",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 32,
+      "rank": 14,
       "title": "BLACKPINK ジェニーの体型に一部ユーザーから心ないコメント 擁護の声が相次ぐ",
       "media": "Kstyle",
       "link": "https://news.yahoo.co.jp/articles/e7e51fadd3ef9db90fc5df59f8429866f0834550",
@@ -2046,73 +1848,40 @@
       "hourlyPosts": null
     },
     {
-      "rank": 33,
-      "title": "「記憶にない」繰り返し余裕の笑みの蔵内氏、「議事を整理して」と逆要求や１０回以上抗議の場面も",
-      "media": "読売新聞オンライン",
-      "link": "https://news.yahoo.co.jp/articles/58b02ef8c14ed032b5c00a261138244737e9e6dc",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7qFFRDEHa8neyhXG8KRLd2PGtn4zfS-VSiyXFgtKIQGjLIEvxjpCft39ZfrTWnspf83dgNzz_PI8a-ndq3aaszqiEl6AE4lN-ZXZWgJUZncOU5VMRDA7S2RTD5U4eSCfYYkuV7O5039iMenCJMpTJYccRLba_kWbE3o9Okws7JdwXpUYXrA4JjAdhu6dqxVnKpmGNMX2Whbgg6dWMFc-QwHBOhL2E_NNVi3-lfLe0-Yy",
-      "date": "12/22(火) 6:30",
+      "rank": 15,
+      "title": "『南田南』弟役にネットざわつく「何者!?」「有名な俳優さん？」「めちゃくちゃイケメン」",
+      "media": "ENCOUNT",
+      "link": "https://news.yahoo.co.jp/articles/71c5a0cd6d04acc4bf33cacef81b31a38b3bd533",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7gpC11v9aktpUgrJKe-0RoC_JaVbfAclxnmtiveA-wS_XyLFskEbmbvMEagRpKTiX9HqLclGQC3keyjA3u90eSDeMur2yUxP1T0tIAxdnIPtAc4zG6pt2t0QKPdcmOCyrks9vqq2eCLnSvgYBNyxuYYKe-ZpxD4AEsdeKIlJVtOLBWPKa0fnWXtVdc_i9_eYuOXmXItHz8lUJXK5j9fp7aAcZYoY62muEKdcWxQSNHZq8NLciotSgkLa4RxvpT4nUw==",
+      "date": "12/22(火) 10:32",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": null
     },
     {
-      "rank": 34,
-      "title": "韓国にまた大物　大谷元同僚が電撃移籍…ノーヒッター達成の57勝右腕、球団発表",
-      "media": "Full-Count",
-      "link": "https://news.yahoo.co.jp/articles/fd24d9eff98bc11ec674fd32af4f919163541c65",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7sBGXGi3KDnThv_xOzKp4fzLy1UF2CwG1WklEr8Cg4oZuysAhvfrjxD726cp3l-PCNNGIa-OU1tRvkdRy8raAe0oJa83S66elwS5IhpHEJ20-RApx6T8A3q7NzEmhBzHK3yycG8W2oQgXmHoGCSoFFVgAPRLuFCo-HLRVc9ZcKujKbXCK8PYph0H0A9CeU2oQr8m9lItySsZSS7VzvBYemwdJ-EdENTZcBawBTAog67OZl1QkZHH34Zvd57gdOs1zQ==",
-      "date": "12/22(火) 10:40",
+      "rank": 16,
+      "title": "知的なインテリ女優も73歳　2人のイケメン息子は俳優に　写真家の夫との生活も語る【徹子の部屋】",
+      "media": "よろず～ニュース",
+      "link": "https://news.yahoo.co.jp/articles/6519c6db6e6e75ba8e9124fa861fb6ba6d7d3506",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWUl3DpwbyYQu91iGxapJChA4W3QQG5QXEN50-Q4oG2fSFY3gi_mnIG9gNhu81zYHiXY7brurvldizGjVTrDrlzktXf_xa-v54eSP_BI4B3ogswHsFd4jaVq0QZdHpY83Iz3yphsN3gqxmxfGIQhveMj9a7Ihu3EUZbr9kK7jiq2wWbCDkumfe78ZZLbquyhi3r_KOtKFMG29SDjsKtPsza2tboDd4wkuPI9Govq5W8JSVNwbW7ab5B_BfTMyu0OfPw==",
+      "date": "12/22(火) 6:50",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": null
     },
     {
-      "rank": 35,
-      "title": "M－1審査員ザワつく「史上初ちゃう？」出場コンビに驚き…ナイツ塙宣之が暴露「確かに…」",
-      "media": "日刊スポーツ",
-      "link": "https://news.yahoo.co.jp/articles/40dace364c90c41edf7dd0f59cadcaa297c3406e",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cA4NzNcHPHfBjuZau5Vm5aLf0DPelTW4hf8NS7pk6YabG6jdeYkiHLft8v16U8F0kWaPu3TtL9FLLj4X7Bljwcd1MXCUaK7LmTG1PsdtCXMcRMsQRxhcDLXO7FfKeiwDxCATqWakTg4D8BJHWIGpu8FYDU1iVH7ZigodkxPi5_Ku69bQ0oVXXgn8wMZxIf9YUVH5VmuT8TRpmI7lBa3-rQFFCjnRoIuyqw3BVaDmj9Z54e1I9EjF0ve1TeNEUB-ctm1N480t4TfmLD9A94o32_Q==",
-      "date": "12/22(火) 11:53",
+      "rank": 17,
+      "title": "夫は１４歳下のイケメン俳優…新婚の４６歳女優、膝丈白ワンピ姿披露！「天使ですか？」「美しすぎます」の声…伊藤歩",
+      "media": "スポーツ報知",
+      "link": "https://news.yahoo.co.jp/articles/3f84f5699e8dc6a6c2aa8195b269dd98e914209e",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWVUuJuHScZKNW_JNXZlfFNm-RYZasP59N7UI4ZL67_0uTrp1GCogtRvfozTGbdnca_LkzA6lnOZrH6OAh5SD39DoXBqAqKO1HurlOHXf8ixTH_EmjkSnpZPLu7AfSVmUAmJ2aXJj01NfX4HvT3_E0gcwLkwrlGjQX7Xpks3lpHEFByQjTxkvIozVkTPTCD9pRWje56urVWxIJpS6iJespHGGZCRLWOkrpiDaaB64D-3G",
+      "date": "12/22(火) 7:38",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": null
     },
     {
-      "rank": 36,
-      "title": "阪神ＦＡ移籍の上林誠知が結婚式　美人妻と超豪華メンバーに騒然「奥さんめちゃくちゃキレイ」「凄い人たちばかり」ＢＤ人気選手の姿も　お笑いコンビが報告",
-      "media": "デイリースポーツ",
-      "link": "https://news.yahoo.co.jp/articles/b38054db506ce1887f4747650ef72d2e44fe2b8e",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7hiKI_TS6afKjRKMCQ1B_fPIw1zD56SmWt1kSghVs37s66mrkJpP1KfbHQ-Y07FgewMdftgWkYDmb1gLxJasZF57lOXRa0Xe-24vSY07fhGGEhYIlOaycG2JsgcRImPwc4EhZWcv2rI2qd3gzAnnYTjX7ctK_u-JQPno3r7yUW_FjbHbSrb9npFa34Z9trAW2407DTjEOa0UX1lzzJXX_7z3ZLOnAZoXdMSSLFMvUTAcnlB-cAEltTh7imISrq_sKA==",
-      "date": "12/22(火) 11:52",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 37,
-      "title": "「Sバンタム級とフェザー級には明らかな違いがある」キャリントンが語った井上尚弥に対する“利点”　怪物も認めた5階級制覇に立ちはだかる「壁」とは？",
-      "media": "CoCoKARAnext",
-      "link": "https://news.yahoo.co.jp/articles/7bdaae54b7f3b9932bb01560669b6d96cbc3615c",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7o6qZFiSwj7BuuIlRe7nXGuprLWODLK5KWGWPduuVPQyKpfGBgBBu2yGbZwmv9MCAKhsKjAIb5tKJt23O_Et3o6dEwFYS_eWEGKnR8CIREjFGdzY_Ff1AqcHgByT2AYTHmdVc9YNy9nGTBT__0igHB0T-L_ZOsw6RoMiALFEGWLMfKkodDx--_ovGdahYGsaRPrESbKq0maL1sWQti2QH-WvklevqgawYUr2uQD7G7yEqL1iRHKfLfD2m7SuzVJr7w==",
-      "date": "12/22(火) 11:05",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 38,
-      "title": "『箱根駅伝＝山』の風潮を覆す？早稲田大・花田監督「この5年間で1番戦力の整った、最強のチーム」　退任の原監督へ「強い青学と戦って勝ちたい」",
-      "media": "日テレNEWS NNN",
-      "link": "https://news.yahoo.co.jp/articles/f0170c4546d255db3e3f6582cf31433df56e1b03",
-      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7qenAJ_LR65DPAXhBS8arNaqDbeptzKP3DMPyl2ZEA-Wn1RyisTSwz54frj32k4vhoZheAh5vfQLW4rDTZnofudw094NOe3WWpGg5aF-1cboDq3V2NF_h0uKvR0o3xe1FmJBui9kYVZ-oprzd5NCqRDbXFC_9-dNSBj9Dnb18iAqdVMXjYES_FJUIZ7f-Hg5uRMhIr5XhWDgoaPSoFee7o41GP0YX780fGUI8R_3DMyq",
-      "date": "12/22(火) 6:00",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": null
-    },
-    {
-      "rank": 39,
+      "rank": 18,
       "title": "顔ちっさ、脚なっが！今年も凄かった「東京ゲームショウ」美人コンパニオンをプレイバック【写真44枚】",
       "media": "インサイド",
       "link": "https://news.yahoo.co.jp/articles/ef6bcf334dcc2de13ba76908714eebb2bd14c7cc",
@@ -2123,12 +1892,243 @@
       "hourlyPosts": null
     },
     {
-      "rank": 40,
+      "rank": 19,
+      "title": "織田翔希が告白「まったくレベルが通用しない」　巨人入団前…味わった“挫折”、プロで待つライバル",
+      "media": "Full-Count",
+      "link": "https://news.yahoo.co.jp/articles/99ce64d9faba477620d413fda7033fcc8926a502",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7jDQGoKAme3UQLcpQD5lli93lVoHZvU5eLM8ceei3DtVdyJdTbrboPKxf7xk3ob2VowrtY-daxDbxKu3jGVfrozZV6TdL-yIgaH_-_2ps_59NHmHL2RtxkJbMbdTMmEh4m3bMNNDQeS4Js76DzOvwPNL_n_gDp1XTHpq2D7GKsOei2r3giEcgR7PAfpTEeMBsgUG6rFvvDR-2eeUiR832XS6Mqt_-ZS9OjHXPwuBAm2bkFtZrszARVw8wBHYlP3hqA==",
+      "date": "12/22(火) 11:34",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 20,
+      "title": "居酒屋の電話で…客「40人入れますか？あ、あと…昼間はありがとうございました」⇒相手の“正体”に、居酒屋店主びっくり「わらしべ長者の現代版みたい」",
+      "media": "ほ・とせなNEWS",
+      "link": "https://news.yahoo.co.jp/articles/848783efcfcae294a70db0f39d22c3581bcc8979",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWX7Skvj7lGiosxDG5-fro_O8uOnMU7Zjhoo2rGlbVEC9UD_oV1T2PIm64utXrLa_SZSkQfhDfQ1YoD7sxZVJO1AqD3iltk_3Fx5tEB226IbHYCvZnka3BX6pIMTg-Wd_HC3ajr4CMEakMWyhUo2MxU2TA0Gmq43nOIuUDKpSKf93s3YcLtcZS_l9t8YELmZ6p8F14L-lvo6_NzKzuu6TbD7KLuaUcGdvHf11UTLjf-9uiadan6VbqoOjAIMp9S7uGg==",
+      "date": "12/22(火) 9:55",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 21,
+      "title": "キンコン西野、クラファン支援者へ謝罪　団体が突然の代表交代、溝口勇児氏が会長に　支援者困惑",
+      "media": "スポニチアネックス",
+      "link": "https://news.yahoo.co.jp/articles/2779bf8d40d700973ade18de5e635e8cf59b2a75",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7rQ_IA6Q0sAiDij9PBoGs0T86q2TEp_to1zgsSJXYeEQk2aHGgnz18DaSIxuAhC_i2UNXbdxlMIyipK7xQDw696CIEcAEem9HuUFLg4nQF15IgEXN8FWcMubEqHa6HEQMlSC1uZ-_MracdnZLZyZTB321YLh0uhWe4AHlnod0cIuF2ezMzz9AJ4Hq8nCz3HSGraP0AdtZLBieXAWniq4Qp6w-50HkK3MAMiyXYxs0zsvuXalXo1TpnTa24LU0_9Wew==",
+      "date": "12/22(火) 9:20",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 22,
+      "title": "「誰かに似てる…」Ｍ-１王者の金髪「べーやん」の顔に見覚え！「激似」の人物が判明「めっちゃわかる！」「輪郭とか目とか」「若い頃に」",
+      "media": "スポーツ報知",
+      "link": "https://news.yahoo.co.jp/articles/3c6177a7b00ca5277e92827fdbb4677235a81173",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWend-IDLRWR4Od-MsdWsgq6D29R-PisbIRt0soWn_QMY2mZ2cynNd7zgZgTSkoZU6PkxRvAyqj4KqdeKgT-ZaSy3bby9OKTq_iGGyYPJw8431TXrZZH3_DjztVbcyP34TcLo7ekEFpXGqFcbXeUG0NBSOqys_geqIFVpFaw2VohTVzkhMY1lvXh465SAd1uPrdV-Rqs8WxaN5v3xEmZUFeoUwwrxVPVbjJmO5GtxSk3m",
+      "date": "12/22(火) 11:20",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 23,
+      "title": "【東京首都圏】週末また雪か...東京・神奈川・千葉・埼玉・茨城など27日（日）にかけて関東甲信地方3時間ごとの雪と雨のシミュレーション",
+      "media": "RSK山陽放送",
+      "link": "https://news.yahoo.co.jp/articles/fcc82935315cc403d49c57d41d79c6013ba5662a",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cOc2xs8Id--R35I6STUHZnVl5cVhRSjwdV06e4wCFMnRGgD0uKOgHyx16CEdzqFvu1YIbL1usl5ubmNvSWtN-1IwtjB-mPDdy9vN-_I10hOEGdqpS7KvYDKEKtIrB-LxNWeG_nghfHXXORfc2EM8oENV3sMFxdmo7F3GGnxX2TwCQ5hvSFS_f_ZW-vgBXia-qVPlpBDMTn5mQHhinKmgsjxIxqwjLm1GaBNSgknP_T03DUICwtEk_Z-MI-1wPh2bPX9QJkQmJHRB4zdFpEcXg7A==",
+      "date": "12/22(火) 7:43",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 24,
+      "title": "ミキ亜生「M-1は漫才の大会」と“不満”　6位に納得いかず「お客さんのウケとかじゃなくて」",
+      "media": "ENCOUNT",
+      "link": "https://news.yahoo.co.jp/articles/b64971da4c0deee6cbc4daf809e4037ef84c29fe",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449c2_HI8uE5M4zLS6V4Spn8dsCYeZgb4ffERHfy3NBmHDnlG2jyTO67obDhA3sUWnkGBQ4oJKlQaLlcFvpLF0RkSNTylalMq_sEdTQhLMaqfxOveM-yHuaJ8Sck0zf62_4-2cbVrkesjQLabUIfP5xqPG84adXVjLelk2LWruX4aTolw_JzU8FgS99HWnndARttpTNgMwCKhJWz0Yqc_D_TjzIn7gmiZlC4sX2KGhzRTd9Ozvbob_4FtzwdY0Kj8FcFYDYDn3mq7-3TDI-wc3l8lw==",
+      "date": "12/21(月) 20:16",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 25,
+      "title": "織田翔希、1か月遅れで巨人施設訪問　極寒1度も笑顔で視察…報道陣50人殺到",
+      "media": "Full-Count",
+      "link": "https://news.yahoo.co.jp/articles/c73d8e9a1ad96613c1eadce4a892c2317a7317bb",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7vjh1d83WAEVZmZoE0njE9NH33Le689wOyn5PpSXGYI2oRL1oZaA91iYYNkrsMm8vXs4wmVPo8j6oDeIICIWZYbysltNjL0kVsBEwrakavggl-FibV3ILCeHkCNgu3FJosZECiW-HeU4G4B6-QIC1hwumBmlp3Avu5sAUvRVt57HXx2aKz5H0U95Ubc-MLNJBiKP1cUST394BcxZTjldPQ83Zrjp74w_sBg2PPcpcnEfJUmq2WKfaWRutP-BKs7J1w==",
+      "date": "12/22(火) 10:07",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 26,
+      "title": "加藤茶　大物と再会！83歳＆79歳の超豪華2S　妻・綾菜が公開「鼻水拭いてくれました」ほのぼのSも",
+      "media": "スポニチアネックス",
+      "link": "https://news.yahoo.co.jp/articles/949ffe0f87c5796670b0708b659d46ebacef99a2",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7hHR5hT3Ld5AitUndt5SCdCnN5xhkkNEddaSK38RyzYIZLnPU5Niz9kQz1FAU31X9WMXLzkeXqTGK88qVxnTbWRoUoty4kVAYDuoCBJcar_cop1WVQkhXrdWHsgGbhyL7tRIEYACxm77_1anwCnxEdHdDnBEqqBGgneQC8cbLrqgWQSeKqf3ex6eKuly4DlwV6EPfAsJypJx2S7HeYmZUt-hR516te4aGSmxstwsyssC0YMIo_SD00ft5YQvyOI_dg==",
+      "date": "12/22(火) 9:30",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 27,
+      "title": "武豊騎手、スマホ持ち込み禁止に私見「その辺はどうなのかな…」「家族が病気でも連絡できない」",
+      "media": "馬トク報知",
+      "link": "https://news.yahoo.co.jp/articles/6266f60f8732b9fa5dd0e9ccaa2fc49a6e8dddc1",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWcClB1VaRKxaupoqUQThmGMaD_zJ1BCYIqwwXNFEMP4OpsBVshMJKj25YElL30OI91zVTB7iPf3eRNIX_6uAcEiabQJ0dQ6gh_iArh6KRhugB39sH7AeLnsP2eqWPphZl1zpbNWsid6WPLZDUE9ljrguCLPGJ7dBww696epZkAw_l_b22JIsVYpPn8_5zNOBwgK1alzPl3xz90VREsZ53sq2oPooSZbA6yMgpOcEv46npOx5rNGPhcIsXwtpx4jzrw==",
+      "date": "12/22(火) 12:26",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 28,
+      "title": "陸上幕僚長に記者「あまりにもお粗末」「“捜査に協力しておけ”と言えばトップが務まるという意思でいたのか？」 報道まで衛生科隊員の目撃把握せず",
+      "media": "ABEMA TIMES",
+      "link": "https://news.yahoo.co.jp/articles/53ad5f7ebaea04ba1068cbd22135fb866e059f80",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cGorFQDJ78AmuDsXZstwEDUCLDmXBhEI4wbFpfxNesM6T8ehURqpV77NGDyeIY_HWjowXL9l6IatwsNBv2MQwg6NHclSDaB3PSwIrrOAkoJiCuWNveD1kJ_GUINgS-lpgMLOw7LFSUlXnhzs_6uAtnN0zB1ya-TgoUPudAHGbvKet9AFUsahysxDSzEJmqQrFB_pjjdNhC2St8tKJJa6JpgZvuxdf55av5pMz98cJlfdSsQdcew3XhA-AqWOvarFP4fhRwQAJKig1nV-yrd33Bw==",
+      "date": "12/21(月) 18:18",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 29,
+      "title": "上田綺世　フランスでもゴール量産に「プレミア移籍のウワサ」「１シーズンでいなくなる？」",
+      "media": "東スポWEB",
+      "link": "https://news.yahoo.co.jp/articles/2f8fa40ff3421d7b0d588c856c633cba12d6598e",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7vPsZmi0QExJ9xcOunmvmqJpDnHDO_n1VUkUJju1FR480yLxhCqL59-TvQwUv64SvkbBPq_wHqdfLdUwat1mNZ0aF3ugviOCFq2GNm7GAl_pcWrzaSexUmIYnh9E3EEgtbXbdKU3rzbZAFapQjJvac2CYi6UuYxDJSimUmDJF3H9p9SoAI_O0rU4tpswfRyNG3oggoFEsiCiEO5EazCAhKdepN4pZmLgNDkNCUlWMRnMvttQ_S0Y8VETrqYmPTJgfQ==",
+      "date": "12/22(火) 9:00",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 30,
+      "title": "【詳しく】ワンヘルスで感情あらわに…“ドン”蔵内氏の証人尋問　「記憶にない」回答も目立つ　金銭授受は重ねて否定　福岡県議会の百条委員会",
+      "media": "TNCテレビ西日本",
+      "link": "https://news.yahoo.co.jp/articles/049e9717a83948aa0afd424d2bf3ca761a9edc46",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449c7r1BzJyOhS8XKPeiiRdBUweKy14-7DL0AQK-MCIvgzEdp1oIHxBDstqiBxyh7zvrA-iKoSiiLs6dDRPK4s8imJx5yzI-V208Zsqpx0zEN5SXKTtE9RIG2Pi98B-R3izcwDB5LJYIRovvFtd0mTFZR4kjBFu3GVxeo6_bm7lSz_Bi1ZRInmTG1bv56-GVlhjc3IWJqaaFsJVlkbrrXJPQWZ-B0ISLT8a7Q4NYyMFgttAPXGPE2tL3i81GuMiu69OlxTcDWu0QLquSHn3XoYgcvQ==",
+      "date": "12/22(火) 5:00",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 31,
+      "title": "「着物で入学式に行ったら笑われました」“当日の姿“が「笑うなんて下品」「羽織ない方が」と875万表示　話を聞いた",
+      "media": "ねとらぼ",
+      "link": "https://news.yahoo.co.jp/articles/68cd684de6cff16963ffb037438d80218299dba4",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWXPKQ7nN1RNo9HG_nngf4Wjs4ModBnSDgiLmjh-9xhC13YwV8KDAhV-IrZbdurwHQia8enWganfo6YV7f0tEzmd_8YOvI1S7tJhN8myTidBYhzbX_NhcFtnQL2JO0uuENdfya-wrqFNZ5xykkqOGqMmLEDg1jOKEUmxn6RPyAsIp_ZeNCSRXNPUhbrYKIsaUgYIsVMAvt59V0MPie_63Umgi8rKaqTGb8pvzTArcP71JVwsci1c4aXPO8e9IxGz5GQ==",
+      "date": "12/22(火) 7:00",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 32,
+      "title": "ちゃんみな、涙の離婚トラブル告白に衝撃広がる　娘の返還命じる判決も会えず",
+      "media": "J-CASTニュース",
+      "link": "https://news.yahoo.co.jp/articles/930ef89d0736d808d4b2e3863246be5baba3758b",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7uFF3NHgiKjyyPIk3BYb6Ffn-yNoe3cM0kJTH-qC_DF_T_Q_1rDJpQSVzJ0Busulf2w3qx4vRlT_9yyR7HPjeIlZrzyHdDzQiJb_FqtlRkPZIu17xEwy25I1NpGLFsedX3x1DY53H32bzMyW2raVXSgsXwOnQXMwOEW6skNqMH7MpY5GCsJF6mdmEi5NTQgS5z-XRBzviz-e-H3fSRvULXXd-eTg1I67JPq_k_ErwxM1",
+      "date": "12/22(火) 12:00",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 33,
+      "title": "５０歳代で転職「過去の実績はどうでもいい」ギャップに愕然、半年で辞める人も…「国が違う」くらい異なる大手と中小",
+      "media": "読売新聞オンライン",
+      "link": "https://news.yahoo.co.jp/articles/edbcbb59c9e2398dd26a557b35c08c3c653afd5a",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449c2_HI8uE5M4zLS6V4Spn8djDghiV3swMqPcxzAdqCKnXWRt6mQ6gX24Z70J08b6h2TGDQ_oFid1oAPTnedfDoOvyayhUh28O6Q5-d9SCVjdf0gwp7m2SpdrUTr_i9Er9mA9Ss-txTSVy9DK45XzogSvf7WVNtJJjnrH6thoVXbUC-Wm3YcyRYIRv3wGHKfXnzLnnMLkRYGrO8r4E3e0QhLC1t9b7qhkz3T1-5mdaEhWQFh-8PKVukiPaSby4b76Soyeqy078JmO_u4c1_ySRUMA==",
+      "date": "12/22(火) 11:05",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 34,
+      "title": "【速報】“ハワイ視察でゴルフ”…議員辞職願を提出　秋田章二県議と松尾統章県議　福岡県議会の海外視察問題",
+      "media": "TNCテレビ西日本",
+      "link": "https://news.yahoo.co.jp/articles/84983d2c9857375bb2f31310842974d7ad96c4cb",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449c7r1BzJyOhS8XKPeiiRdBUzHNGfaUMa5W154vIz1j7b-gNRQ5fDCuun7vEuCe8jgJXKrVKc5Xe5RwCsoBni7mpnB2tk3nxSnK1Ub0KGUD7kcFt12ijTuCehQD-SB9OCJeJwvTLpV5YkgZsM_q3YSeyIoPIyIr0TuVA16cGpD2t5AsAZF0FBzEAxUjTjMpbc_HSt_QrRVJI9grZbVA4b0bW73Xl1i4RIgu8g1xyV-9TuU0WbU5zV8U588Iys1TNVenrCd5eZfyP4-2avau6Al7ag==",
+      "date": "12/22(火) 9:52",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 35,
+      "title": "韓国にまた大物　大谷元同僚が電撃移籍…ノーヒッター達成の57勝右腕、球団発表",
+      "media": "Full-Count",
+      "link": "https://news.yahoo.co.jp/articles/fd24d9eff98bc11ec674fd32af4f919163541c65",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7sBGXGi3KDnThv_xOzKp4fzLy1UF2CwG1WklEr8Cg4oZuysAhvfrjxD726cp3l-PCNNGIa-OU1tRvkdRy8raAe0oJa83S66elwS5IhpHEJ20-RApx6T8A3q7NzEmhBzHK3yycG8W2oQgXmHoGCSoFFVgAPRLuFCo-HLRVc9ZcKujKbXCK8PYph0H0A9CeU2oQr8m9lItySsZSS7VzvBYemwdJ-EdENTZcBawBTAog67OZl1QkZHH34Zvd57gdOs1zQ==",
+      "date": "12/22(火) 10:40",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 36,
+      "title": "小泉氏「あざと暴行、結び付かず」　3尉死亡の報告メールで　参院委",
+      "media": "時事通信",
+      "link": "https://news.yahoo.co.jp/articles/b28fce745feba0e7bf2a9fdedfcf58cfbaaf7a89",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7mUgq2LSgurTvpArk7tS2cv4_VayyJcRsmOHBvLNCkTvXa4_76PinSrR7CMvEuEnMUbJbtEoR-gIyCavv5xPBFqGxbRUkFjuuBzmHJyudEZaTSNviiAa-J2hZql2xdj9rWuig4R8kn9dc66ZLeVqIIsRDOMGN7qc3sD3IcdD9YLW03jn8mmRNn6t3pkKgBOLSAZMBPEYNcybn3cUe8trzjLYnLHUx4erdibheXtM04Tn",
+      "date": "12/22(火) 10:28",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 37,
+      "title": "阪神ＦＡ移籍の上林誠知が結婚式　美人妻と超豪華メンバーに騒然「奥さんめちゃくちゃキレイ」「凄い人たちばかり」ＢＤ人気選手の姿も　お笑いコンビが報告",
+      "media": "デイリースポーツ",
+      "link": "https://news.yahoo.co.jp/articles/b38054db506ce1887f4747650ef72d2e44fe2b8e",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7hiKI_TS6afKjRKMCQ1B_fPIw1zD56SmWt1kSghVs37s66mrkJpP1KfbHQ-Y07FgewMdftgWkYDmb1gLxJasZF57lOXRa0Xe-24vSY07fhGGEhYIlOaycG2JsgcRImPwc4EhZWcv2rI2qd3gzAnnYTjX7ctK_u-JQPno3r7yUW_FjbHbSrb9npFa34Z9trAW2407DTjEOa0UX1lzzJXX_7z3ZLOnAZoXdMSSLFMvUTAcnlB-cAEltTh7imISrq_sKA==",
+      "date": "12/22(火) 11:52",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 38,
       "title": "ヤーレンズ楢原、大吉の“時間オーバー”指摘に感謝　真意を推察「絶対減点してない」",
       "media": "ENCOUNT",
       "link": "https://news.yahoo.co.jp/articles/ba5a7a3cc5f007c00878d9927dd0399f2ff8d693",
       "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449caTQa0tJdjjKcyZaW66Ow7l_w0sr-x49iEn9KN-Qpq5_pattSQQsdGSgxnU4GR_5Ce3gxRvngf0oXjzh3XecRxZBwnvjobT0os6dnNwPecPcFNYUiYAFFWWK0uJrJeLA1oxDYMz3sbItSv3sJU9DP30XBB0sFE6lSfPJ6_kIQ5cDXqxAbGPS3GyYovJcyNVdGhLURctiun6meiYqYPdcEKBiVrxtSWsSoCc2hjpNuRAMYKbtSTK8rrnzDIr8zrAU5VtuQj9xbKyhQ4ZYc3oc9bg==",
       "date": "12/22(火) 11:31",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 39,
+      "title": "「今まで買ったダウンの中で一番あたたかい」　モンベルの“軽量ダウンパーカー”が大好評　「着ているのを忘れるほど軽い」「キャンプでも使い回せます」",
+      "media": "ねとらぼ",
+      "link": "https://news.yahoo.co.jp/articles/dc58ad150b15edb41327578ac22ce144c27f0d9a",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cGorFQDJ78AmuDsXZstwEDYfNSkV2TowCDj69fKiRJaqpWPx7rBgwuErEK_qcwk1F8aYtSNR3Rm-VVAx1pDDzhHXwg99H0LuNhWcGZXHA-MM8jozKZRz7CE3TNl_9gMLo4j31U4WWZerK8emcNG5UYZcmXu5KgntmXDA_3uV4ZyMv47Wemb0b0TFGbQ59IuyBmbYGF-KDdVam03V6tf7YdRLOgtNgNHoJltYymdWwiYU2oIzNhpvvJFIHlsgs67Wi7FvYlFWHzxIz0ede3OIHvw==",
+      "date": "12/21(月) 21:35",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": null
+    },
+    {
+      "rank": 40,
+      "title": "子どもを連れて実家に帰省した娘。父「何食べる？」→用意していたのは……まさかの光景に「拍手喝采ですよ」「これは素敵なじーじ」「可愛い」",
+      "media": "ほ・とせなNEWS",
+      "link": "https://news.yahoo.co.jp/articles/8459f79fc503ca12aa31ddd50e4f05c70ed12714",
+      "thumbnail": "https://news-pctr.c.yimg.jp/uUzvQ3lML_bkIqyakc1vFlbRKZtM9u5XWE0uy3m1LJu6SLQ0Hjm4rTXshTvF449cq0JKZLiRmgXVveKb6PQuWa25sHRwLgCw8kgJL8oiKcR2Lkz9wVlfN1_zFyFHLxdPp4OvaAR6n2i5Fp2XZlw5XoMtT-fGnhHhJbk8bijkGxxjypWKRsQQG50aGGrMxZUoLZrf8hr4PSxpWvf8CPKb7n6ZJJQIfnhbv8726Mtsr1BsqJYmYWaRRZh4KglsEi8poT3QdX86v7gfS3pBHhOOoagQYfzv11UewNOM_rW97gQWv1leMJhV1Vj9npatL8Z6-TMt2OnMwNYjbDh8WidnlQ==",
+      "date": "12/22(火) 10:52",
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": null
@@ -2140,11 +2140,11 @@
       "title": "小泉氏「あざと暴行、結び付かず」　3尉死亡の報告メールで　参院委",
       "media": "時事通信",
       "link": "https://news.yahoo.co.jp/articles/b28fce745feba0e7bf2a9fdedfcf58cfbaaf7a89",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000026-jij-000-20-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=17&cw=956&ch=956&exp=10800",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000026-jij-000-21-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=17&cw=956&ch=956&exp=10800",
       "date": "12/22(火) 10:28",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 1231
+      "hourlyPosts": 1217
     },
     {
       "rank": 2,
@@ -2155,21 +2155,32 @@
       "date": "12/22(火) 11:35",
       "hasVideo": true,
       "isPay": false,
-      "hourlyPosts": 1129
+      "hourlyPosts": 968
     },
     {
       "rank": 3,
       "title": "山梨、救助ヘリ5分1万円徴収へ　県、閉山期の富士山で遭難抑止策",
       "media": "共同通信",
       "link": "https://news.yahoo.co.jp/articles/157f5df76959b13a336a55ce03c2373807bc85be",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000076-kyodonews-000-26-view.jpg?pri=l&w=192&h=192&order=c2r&cx=388&cy=0&cw=1424&ch=1424&exp=10800",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000076-kyodonews-000-30-view.jpg?pri=l&w=192&h=192&order=c2r&cx=388&cy=0&cw=1424&ch=1424&exp=10800",
       "date": "12/22(火) 11:08",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 653
+      "hourlyPosts": 601
     },
     {
       "rank": 4,
+      "title": "退室する小泉大臣に記者が大声で「ご自身がメール読んだんですか？ 怠慢じゃないですか？」 8秒間で4問ぶつけた瞬間",
+      "media": "ABEMA TIMES",
+      "link": "https://news.yahoo.co.jp/articles/a962871c4ec6b50609b22a73708c88ef98b97cd6",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-10299580-abemav-000-5-view.jpg?pri=l&w=192&h=192&order=c2r&cx=223&cy=0&cw=450&ch=450&exp=10800",
+      "date": "12/22(火) 11:36",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 588
+    },
+    {
+      "rank": 5,
       "title": "【速報】“ハワイ視察でゴルフ”…議員辞職願を提出　秋田章二県議と松尾統章県議　福岡県議会の海外視察問題",
       "media": "TNCテレビ西日本",
       "link": "https://news.yahoo.co.jp/articles/84983d2c9857375bb2f31310842974d7ad96c4cb",
@@ -2177,29 +2188,18 @@
       "date": "12/22(火) 9:52",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 647
-    },
-    {
-      "rank": 5,
-      "title": "退室する小泉大臣に記者が大声で「ご自身がメール読んだんですか？ 怠慢じゃないですか？」 8秒間で4問ぶつけた瞬間",
-      "media": "ABEMA TIMES",
-      "link": "https://news.yahoo.co.jp/articles/a962871c4ec6b50609b22a73708c88ef98b97cd6",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-10299580-abemav-000-4-view.jpg?pri=l&w=192&h=192&order=c2r&cx=223&cy=0&cw=450&ch=450&exp=10800",
-      "date": "12/22(火) 11:36",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 549
+      "hourlyPosts": 581
     },
     {
       "rank": 6,
       "title": "「記憶にない」繰り返し余裕の笑みの蔵内氏、「議事を整理して」と逆要求や１０回以上抗議の場面も",
       "media": "読売新聞オンライン",
       "link": "https://news.yahoo.co.jp/articles/58b02ef8c14ed032b5c00a261138244737e9e6dc",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000068-yom-000-17-view.jpg?pri=l&w=192&h=192&order=c2r&cx=89&cy=0&cw=333&ch=333&exp=10800",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000068-yom-000-18-view.jpg?pri=l&w=192&h=192&order=c2r&cx=89&cy=0&cw=333&ch=333&exp=10800",
       "date": "12/22(火) 6:30",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 376
+      "hourlyPosts": 375
     },
     {
       "rank": 7,
@@ -2210,7 +2210,7 @@
       "date": "12/21(月) 17:15",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 358
+      "hourlyPosts": 352
     },
     {
       "rank": 8,
@@ -2221,18 +2221,18 @@
       "date": "12/21(月) 15:00",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 344
+      "hourlyPosts": 348
     },
     {
       "rank": 9,
       "title": "マクドナルド、一部メニュー見直し発表　「マックポーク」「倍マックポーク」「サイドサラダ」販売終了へ",
       "media": "オリコン",
       "link": "https://news.yahoo.co.jp/articles/f179fecd392f6a876cbcce5c80498626c187e7c9",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000376-oric-000-7-view.jpg?pri=l&w=192&h=192&order=c2r&cx=190&cy=0&cw=420&ch=420&exp=10800",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000376-oric-000-8-view.jpg?pri=l&w=192&h=192&order=c2r&cx=190&cy=0&cw=420&ch=420&exp=10800",
       "date": "12/22(火) 9:02",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 310
+      "hourlyPosts": 298
     },
     {
       "rank": 10,
@@ -2243,7 +2243,7 @@
       "date": "12/22(火) 11:00",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 273
+      "hourlyPosts": 252
     },
     {
       "rank": 11,
@@ -2254,10 +2254,21 @@
       "date": "12/22(火) 6:15",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 218
+      "hourlyPosts": 209
     },
     {
       "rank": 12,
+      "title": "野球部監督の高校講師が監督控室で知人女性と性行為、停職４か月…県教委「女性は成人で学校関係者かは明かせない」",
+      "media": "読売新聞オンライン",
+      "link": "https://news.yahoo.co.jp/articles/bc67a1da3362c070d7c1ed382741bd5d347c66de",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000039-yomosaka-000-16-view.jpg?pri=l&w=192&h=192&order=c2r&cx=84&cy=0&cw=333&ch=333&exp=10800",
+      "date": "12/22(火) 11:36",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 197
+    },
+    {
+      "rank": 13,
       "title": "中島みゆき、12年ぶり紅白出場　NHK発表　夫婦演じた亡き倉本聰さんへの思い込め「慕情」届ける",
       "media": "スポニチアネックス",
       "link": "https://news.yahoo.co.jp/articles/f22c932e930209ac2986f0d82ddaa08eda07cbba",
@@ -2265,32 +2276,10 @@
       "date": "12/22(火) 11:00",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 215
-    },
-    {
-      "rank": 13,
-      "title": "野球部監督の高校講師が監督控室で知人女性と性行為、停職４か月…県教委「女性は成人で学校関係者かは明かせない」",
-      "media": "読売新聞オンライン",
-      "link": "https://news.yahoo.co.jp/articles/bc67a1da3362c070d7c1ed382741bd5d347c66de",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000039-yomosaka-000-14-view.jpg?pri=l&w=192&h=192&order=c2r&cx=84&cy=0&cw=333&ch=333&exp=10800",
-      "date": "12/22(火) 11:36",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 201
+      "hourlyPosts": 184
     },
     {
       "rank": 14,
-      "title": "【速報】小泉大臣「格闘によりできたアザとの印象」報告メールの「無数のアザ」めぐり　隊員遺族とは2回目の面会",
-      "media": "TBS NEWS DIG Powered by JNN",
-      "link": "https://news.yahoo.co.jp/articles/c359d671fbf3ba6dc55aeef5f9664e99d87ba696",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-07343790-jnn-000-6-view.jpg?pri=l&w=192&h=192&order=c2r&cx=419&cy=0&cw=1080&ch=1080&exp=10800",
-      "date": "12/22(火) 9:43",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 183
-    },
-    {
-      "rank": 15,
       "title": "ランチ代“300円未満”が最多に?　ランチは“家計の調整役”止まらぬ物価高にどうやりくり?【Nスタ解説】",
       "media": "TBS NEWS DIG Powered by JNN",
       "link": "https://news.yahoo.co.jp/articles/74255c355b51cc4d4919730f48a13a5fecbe1308",
@@ -2298,7 +2287,18 @@
       "date": "12/21(月) 20:20",
       "hasVideo": true,
       "isPay": false,
-      "hourlyPosts": 181
+      "hourlyPosts": 180
+    },
+    {
+      "rank": 15,
+      "title": "【速報】小泉大臣「格闘によりできたアザとの印象」報告メールの「無数のアザ」めぐり　隊員遺族とは2回目の面会",
+      "media": "TBS NEWS DIG Powered by JNN",
+      "link": "https://news.yahoo.co.jp/articles/c359d671fbf3ba6dc55aeef5f9664e99d87ba696",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-07343790-jnn-000-6-view.jpg?pri=l&w=192&h=192&order=c2r&cx=419&cy=0&cw=1080&ch=1080&exp=10800",
+      "date": "12/22(火) 9:43",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 161
     },
     {
       "rank": 16,
@@ -2309,7 +2309,7 @@
       "date": "12/22(火) 10:04",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 179
+      "hourlyPosts": 159
     },
     {
       "rank": 17,
@@ -2320,18 +2320,18 @@
       "date": "12/21(月) 14:05",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 158
+      "hourlyPosts": 155
     },
     {
       "rank": 18,
-      "title": "学生で100万円超えも!?「痛バ」に「スピ活」…いくら使った?「今年の推し活」【THE TIME,】",
-      "media": "TBS NEWS DIG Powered by JNN",
-      "link": "https://news.yahoo.co.jp/articles/a6a7e15ef3ed1aecc31b1bf3ff858d4a065d4486",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-23172239-jnn-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=382&cy=0&cw=1187&ch=1187&exp=10800",
-      "date": "12/22(火) 10:00",
+      "title": "武豊騎手、スマホ持ち込み禁止に私見「その辺はどうなのかな…」「家族が病気でも連絡できない」",
+      "media": "馬トク報知",
+      "link": "https://news.yahoo.co.jp/articles/6266f60f8732b9fa5dd0e9ccaa2fc49a6e8dddc1",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-12221076-umatokuh-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=1154&ch=1154&exp=10800",
+      "date": "12/22(火) 12:26",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 154
+      "hourlyPosts": 145
     },
     {
       "rank": 19,
@@ -2342,7 +2342,7 @@
       "date": "12/22(火) 9:32",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 154
+      "hourlyPosts": 144
     },
     {
       "rank": 20,
@@ -2353,10 +2353,21 @@
       "date": "12/22(火) 5:09",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 146
+      "hourlyPosts": 140
     },
     {
       "rank": 21,
+      "title": "学生で100万円超えも!?「痛バ」に「スピ活」…いくら使った?「今年の推し活」【THE TIME,】",
+      "media": "TBS NEWS DIG Powered by JNN",
+      "link": "https://news.yahoo.co.jp/articles/a6a7e15ef3ed1aecc31b1bf3ff858d4a065d4486",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-23172239-jnn-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=382&cy=0&cw=1187&ch=1187&exp=10800",
+      "date": "12/22(火) 10:00",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 136
+    },
+    {
+      "rank": 22,
       "title": "《独占スクープインタビュー》「娘を返して」ちゃんみなが明かす「夫との離婚協議＆実娘連れ去り」",
       "media": "FRIDAY",
       "link": "https://news.yahoo.co.jp/articles/c2e1ba2605c1dd12f1b2d42c2cb15130f2944114",
@@ -2364,18 +2375,7 @@
       "date": "12/21(月) 19:10",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 136
-    },
-    {
-      "rank": 22,
-      "title": "河野太郎氏「私はブチ切れて」防衛相としての経験明かす　小泉防衛相の自衛官死スルーの原因にメール報告と指摘",
-      "media": "J-CASTニュース",
-      "link": "https://news.yahoo.co.jp/articles/cfbf5f4379c1a102abfcc7dece3416db49b63cbb",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000002-jct-000-3-view.jpg?pri=l&w=192&h=192&order=c2r&cx=100&cy=0&cw=430&ch=430&exp=10800",
-      "date": "12/22(火) 7:30",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 135
+      "hourlyPosts": 134
     },
     {
       "rank": 23,
@@ -2386,18 +2386,18 @@
       "date": "12/21(月) 17:01",
       "hasVideo": true,
       "isPay": false,
-      "hourlyPosts": 131
+      "hourlyPosts": 129
     },
     {
       "rank": 24,
-      "title": "【速報】血管炎治療薬「タブネオス」の製造販売承認　来年3月末の取り消しを発表　承認取り消しは過去2例目　厚生労働省",
-      "media": "TBS NEWS DIG Powered by JNN",
-      "link": "https://news.yahoo.co.jp/articles/d6403d1ada0dc12abb69ebc07fa1f5732fcfd379",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-07343813-jnn-000-6-view.jpg?pri=l&w=192&h=192&order=c2r&cx=420&cy=0&cw=1080&ch=1080&exp=10800",
-      "date": "12/22(火) 10:54",
+      "title": "河野太郎氏「私はブチ切れて」防衛相としての経験明かす　小泉防衛相の自衛官死スルーの原因にメール報告と指摘",
+      "media": "J-CASTニュース",
+      "link": "https://news.yahoo.co.jp/articles/cfbf5f4379c1a102abfcc7dece3416db49b63cbb",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000002-jct-000-3-view.jpg?pri=l&w=192&h=192&order=c2r&cx=100&cy=0&cw=430&ch=430&exp=10800",
+      "date": "12/22(火) 7:30",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 123
+      "hourlyPosts": 126
     },
     {
       "rank": 25,
@@ -2408,7 +2408,7 @@
       "date": "12/22(火) 9:38",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 120
+      "hourlyPosts": 114
     },
     {
       "rank": 26,
@@ -2419,32 +2419,21 @@
       "date": "12/21(月) 17:00",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 117
-    },
-    {
-      "rank": 27,
-      "title": "2027年度予算案の一般会計、150兆円超で調整　過去最大",
-      "media": "毎日新聞",
-      "link": "https://news.yahoo.co.jp/articles/296e24ce4060bb83cc95ae1709bae468738da60a",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000055-mai-000-3-view.jpg?pri=l&w=192&h=192&order=c2r&cx=91&cy=0&cw=689&ch=689&exp=10800",
-      "date": "12/21(月) 22:55",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 112
-    },
-    {
-      "rank": 28,
-      "title": "激安の「スーパー玉出」運営会社に39億円を追徴課税　大阪国税局",
-      "media": "朝日新聞",
-      "link": "https://news.yahoo.co.jp/articles/2f7b0137d3b3e8426b705d436b8c6b453200bbdf",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000001-asahi-000-3-view.jpg?pri=l&w=192&h=192&order=c2r&cx=107&cy=0&cw=426&ch=426&exp=10800",
-      "date": "12/22(火) 5:00",
-      "hasVideo": false,
-      "isPay": false,
       "hourlyPosts": 110
     },
     {
-      "rank": 29,
+      "rank": 27,
+      "title": "「ラブブ」ブームのあっけない終幕　「ポップマート」売上高ほぼ半減、転売市場では定価の7分の1で取引も",
+      "media": "J-CASTニュース",
+      "link": "https://news.yahoo.co.jp/articles/82461ca7794736cf9af83d2e9784a2d2dd610a5a",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000007-jct-000-4-view.jpg?pri=l&w=192&h=192&order=c2r&cx=235&cy=0&cw=730&ch=730&exp=10800",
+      "date": "12/22(火) 11:30",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 109
+    },
+    {
+      "rank": 28,
       "title": "横浜市長 現在の住宅を退去へ　市の負担が多く市民などから疑問の声も",
       "media": "テレビ朝日系（ANN）",
       "link": "https://news.yahoo.co.jp/articles/a66947ddc87e6f1a1b118deadbcab378a0422a3d",
@@ -2455,7 +2444,29 @@
       "hourlyPosts": 108
     },
     {
+      "rank": 29,
+      "title": "2027年度予算案の一般会計、150兆円超で調整　過去最大",
+      "media": "毎日新聞",
+      "link": "https://news.yahoo.co.jp/articles/296e24ce4060bb83cc95ae1709bae468738da60a",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000055-mai-000-3-view.jpg?pri=l&w=192&h=192&order=c2r&cx=91&cy=0&cw=689&ch=689&exp=10800",
+      "date": "12/21(月) 22:55",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 105
+    },
+    {
       "rank": 30,
+      "title": "激安の「スーパー玉出」運営会社に39億円を追徴課税　大阪国税局",
+      "media": "朝日新聞",
+      "link": "https://news.yahoo.co.jp/articles/2f7b0137d3b3e8426b705d436b8c6b453200bbdf",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000001-asahi-000-3-view.jpg?pri=l&w=192&h=192&order=c2r&cx=107&cy=0&cw=426&ch=426&exp=10800",
+      "date": "12/22(火) 5:00",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 104
+    },
+    {
+      "rank": 31,
       "title": "蔵内前議長「金銭の授受はございません」新村元副議長の“料亭で500万円”を百条委で否定 ハワイ視察ゴルフ「私の提案」",
       "media": "KBC九州朝日放送",
       "link": "https://news.yahoo.co.jp/articles/3ad457c71c4beaa4c96a239be6ebb9b59de49ab7",
@@ -2463,54 +2474,10 @@
       "date": "12/21(月) 15:33",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 106
-    },
-    {
-      "rank": 31,
-      "title": "「ラブブ」ブームのあっけない終幕　「ポップマート」売上高ほぼ半減、転売市場では定価の7分の1で取引も",
-      "media": "J-CASTニュース",
-      "link": "https://news.yahoo.co.jp/articles/82461ca7794736cf9af83d2e9784a2d2dd610a5a",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000007-jct-000-3-view.jpg?pri=l&w=192&h=192&order=c2r&cx=235&cy=0&cw=730&ch=730&exp=10800",
-      "date": "12/22(火) 11:30",
-      "hasVideo": false,
-      "isPay": false,
       "hourlyPosts": 103
     },
     {
       "rank": 32,
-      "title": "男性が“パパ活”止めようとトラブルに…31歳男性への殺人未遂容疑で女子高校生が逮捕された事件 2人はネットゲーム通じ知り合う",
-      "media": "東海テレビ",
-      "link": "https://news.yahoo.co.jp/articles/adc8e5e059e83e12ef9adb9c9468ea6156cfa34e",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90049936-tokaiv-000-2-thumb.jpg?pri=l&w=192&h=192&order=c2r&cx=140&cy=0&cw=360&ch=360&exp=10800",
-      "date": "12/22(火) 11:39",
-      "hasVideo": true,
-      "isPay": false,
-      "hourlyPosts": 102
-    },
-    {
-      "rank": 33,
-      "title": "豪快キャプテン、M―1酷評に反論「史上最低と言われていますが…」「これからの僕らを見て」",
-      "media": "スポニチアネックス",
-      "link": "https://news.yahoo.co.jp/articles/f285f695316c6f0a574b282c8dddbff261a2595c",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261221-00000202-spnannex-000-13-view.jpg?pri=l&w=192&h=192&order=c2r&cx=167&cy=0&cw=766&ch=766&exp=10800",
-      "date": "12/21(月) 13:08",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 99
-    },
-    {
-      "rank": 34,
-      "title": "「何言ってるか意味不明」小沢一郎氏　“古巣”の小川淳也代表を辛口評価…立憲・民改再結集は「ダメな者同士」と酷評",
-      "media": "女性自身",
-      "link": "https://news.yahoo.co.jp/articles/de72acb2dd83cf98060aabd1957b6c32fffd78ab",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000017-jisin-000-6-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=1200&ch=1200&exp=10800",
-      "date": "12/22(火) 11:00",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 99
-    },
-    {
-      "rank": 35,
       "title": "礼二がＭ-１グランプリの“総括”で放った一言にネット震える「真顔で…」「意味こめてる」「間違いなく」",
       "media": "スポーツ報知",
       "link": "https://news.yahoo.co.jp/articles/09d4eb3aadde7274a3449496acdbe65d42eae0c4",
@@ -2518,10 +2485,54 @@
       "date": "12/22(火) 12:07",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 95
+      "hourlyPosts": 99
+    },
+    {
+      "rank": 33,
+      "title": "不登校児らを「ポンコツ」 発言市議の問責採決へ 宝塚市の市議会",
+      "media": "テレビ朝日系（ANN）",
+      "link": "https://news.yahoo.co.jp/articles/14d9f97f5062f9082f2068cf7cb810b4b2257d1b",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000031-ann-000-11-thumb.jpg?pri=l&w=192&h=192&order=c2r&cx=140&cy=0&cw=360&ch=360&exp=10800",
+      "date": "12/22(火) 12:07",
+      "hasVideo": true,
+      "isPay": false,
+      "hourlyPosts": 98
+    },
+    {
+      "rank": 34,
+      "title": "【速報】血管炎治療薬「タブネオス」の製造販売承認　来年3月末の取り消しを発表　承認取り消しは過去2例目　厚生労働省",
+      "media": "TBS NEWS DIG Powered by JNN",
+      "link": "https://news.yahoo.co.jp/articles/d6403d1ada0dc12abb69ebc07fa1f5732fcfd379",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-07343813-jnn-000-6-view.jpg?pri=l&w=192&h=192&order=c2r&cx=420&cy=0&cw=1080&ch=1080&exp=10800",
+      "date": "12/22(火) 10:54",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 92
+    },
+    {
+      "rank": 35,
+      "title": "「何言ってるか意味不明」小沢一郎氏　“古巣”の小川淳也代表を辛口評価…立憲・民改再結集は「ダメな者同士」と酷評",
+      "media": "女性自身",
+      "link": "https://news.yahoo.co.jp/articles/de72acb2dd83cf98060aabd1957b6c32fffd78ab",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000017-jisin-000-7-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=1200&ch=1200&exp=10800",
+      "date": "12/22(火) 11:00",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 91
     },
     {
       "rank": 36,
+      "title": "民主改革の会、衝撃の支持率0.0％　米山隆一氏「このままでは早晩消滅します」",
+      "media": "J-CASTニュース",
+      "link": "https://news.yahoo.co.jp/articles/bb7380126a3ffcc2af9f23543f568ef188136928",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000009-jct-000-3-view.jpg?pri=l&w=192&h=192&order=c2r&cx=244&cy=0&cw=800&ch=800&exp=10800",
+      "date": "12/22(火) 12:30",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 89
+    },
+    {
+      "rank": 37,
       "title": "「ずっと“なめられていた”」小泉進次郎防衛相に届かなかった陸自3尉死亡事件の真相…元レンジャー隊員が指摘する自衛隊の「隠蔽体質」",
       "media": "女性自身",
       "link": "https://news.yahoo.co.jp/articles/4480b3c2474862fe1e2c02ca4778a03a6cf93b66",
@@ -2529,43 +2540,21 @@
       "date": "12/22(火) 6:00",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 92
-    },
-    {
-      "rank": 37,
-      "title": "森下翔太もポスティング容認を要求か　優勝旅行を辞退しオフ返上の野球漬けの裏に何が…　鬼筆のトラ漫遊記",
-      "media": "産経新聞",
-      "link": "https://news.yahoo.co.jp/articles/bcfebce751d6333d6e2f1c0245760e76f089855b",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000056-san-000-4-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=0&cw=1111&ch=1111&exp=10800",
-      "date": "12/22(火) 11:33",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 90
-    },
-    {
-      "rank": 38,
-      "title": "新宿の横断歩道で『江南スタイル』に合わせて踊りながら渡る韓国人たち…迷惑行為との指摘",
-      "media": "中央日報日本語版",
-      "link": "https://news.yahoo.co.jp/articles/b9f55b2f74c83955d4e65771bec833a2da6f0930",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-00000034-cnippou-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=213&cy=0&cw=853&ch=853&exp=10800",
-      "date": "12/22(火) 10:54",
-      "hasVideo": false,
-      "isPay": false,
       "hourlyPosts": 89
     },
     {
-      "rank": 39,
-      "title": "玉川徹氏、小泉防衛相の「資質」に言及　自衛官死亡めぐるメール問題「国会で本人追及を」",
-      "media": "日刊スポーツ",
-      "link": "https://news.yahoo.co.jp/articles/4eb0b121e87d86212e12d31330c78b0608fe4ba5",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-42220285-nksports-000-4-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=272&cw=1029&ch=1029&exp=10800",
-      "date": "12/22(火) 9:51",
-      "hasVideo": false,
+      "rank": 38,
+      "title": "男性が“パパ活”止めようとトラブルに…31歳男性への殺人未遂容疑で女子高校生が逮捕された事件 2人はネットゲーム通じ知り合う",
+      "media": "東海テレビ",
+      "link": "https://news.yahoo.co.jp/articles/adc8e5e059e83e12ef9adb9c9468ea6156cfa34e",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-90049936-tokaiv-000-2-thumb.jpg?pri=l&w=192&h=192&order=c2r&cx=140&cy=0&cw=360&ch=360&exp=10800",
+      "date": "12/22(火) 11:39",
+      "hasVideo": true,
       "isPay": false,
-      "hourlyPosts": 87
+      "hourlyPosts": 86
     },
     {
-      "rank": 40,
+      "rank": 39,
       "title": "カズレーザー、来年から「Ｑさま！！」出演休止を電撃発表　通算５０勝の絶対王者「答えすぎて」１０年の活躍に一区切り",
       "media": "スポーツ報知",
       "link": "https://news.yahoo.co.jp/articles/bca63b555837ca2ca813b98a270a4d9821faf58f",
@@ -2573,10 +2562,21 @@
       "date": "12/22(火) 1:14",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 87
+      "hourlyPosts": 84
+    },
+    {
+      "rank": 40,
+      "title": "中島美嘉、「声帯ポリープ」と診断　歌唱活動を休止「治療に専念」　先月ライブを喉の不調により途中で中止",
+      "media": "スポーツ報知",
+      "link": "https://news.yahoo.co.jp/articles/7fe29884c2dc704c2d4e9cf175f5c17853704c9e",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261222-12221083-sph-000-12-view.jpg?pri=l&w=192&h=192&order=c2r&cx=0&cy=86&cw=725&ch=725&exp=10800",
+      "date": "12/22(火) 12:37",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 80
     }
   ],
-  "updatedAt": "2026-12-22T04:01:07.689271+00:00",
+  "updatedAt": "2026-12-22T04:30:47.637933+00:00",
   "sites": [
     {
       "id": "hachima",
