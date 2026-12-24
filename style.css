@@ -88,14 +88,18 @@ body {
   66% { transform: translate(-20px, 30px) scale(0.95); }
 }
 
-/* ===== Header ===== */
-.header {
+/* ===== Sticky Top (Header + View Switch) ===== */
+.sticky-top {
   position: sticky;
   top: 0;
   z-index: 100;
   background: rgba(11, 13, 23, 0.85);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
+}
+
+/* ===== Header ===== */
+.header {
   border-bottom: 1px solid var(--border);
 }
 
@@ -318,8 +322,7 @@ body {
   border-bottom: 1px solid var(--border);
   overflow-x: auto;
   scrollbar-width: none;
-  position: sticky;
-  top: 57px;
+  position: relative;
   z-index: 98;
 }
 
@@ -632,10 +635,7 @@ body {
 
 /* ===== View Switch ===== */
 .view-switch {
-  position: relative;
-  z-index: 99;
   border-bottom: 1px solid var(--border);
-  background: rgba(11, 13, 23, 0.6);
 }
 
 .view-switch-inner {
