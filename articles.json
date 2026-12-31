@@ -2,6 +2,19 @@
   "ok": true,
   "articles": [
     {
+      "siteId": "hachima",
+      "siteName": "はちま起稿",
+      "siteShortName": "はちま",
+      "siteColor": "#f472b6",
+      "siteGradient": "linear-gradient(135deg, #f472b6, #fb923c)",
+      "siteBgAlpha": "rgba(244, 114, 182, 0.12)",
+      "title": "【C109】コミケのサークル行列を5000円でスキップできる！？セクシー女優・乙アリスのサークルが物議",
+      "description": "続きを読む",
+      "link": "http://blog.esuteru.com/archives/10599452.html",
+      "pubDate": "2026-12-31T19:30:53+09:00",
+      "thumbnail": "https://livedoor.blogimg.jp/hatima/imgs/6/b/6bf1582c.png"
+    },
+    {
       "siteId": "jin",
       "siteName": "俺的ゲーム速報＠刃",
       "siteShortName": "俺的",
@@ -611,19 +624,6 @@
       "link": "http://blog.esuteru.com/archives/10599233.html",
       "pubDate": "2026-12-31T10:30:33+09:00",
       "thumbnail": "https://livedoor.blogimg.jp/hatima/imgs/9/f/9f267270.jpg"
-    },
-    {
-      "siteId": "hachima",
-      "siteName": "はちま起稿",
-      "siteShortName": "はちま",
-      "siteColor": "#f472b6",
-      "siteGradient": "linear-gradient(135deg, #f472b6, #fb923c)",
-      "siteBgAlpha": "rgba(244, 114, 182, 0.12)",
-      "title": "【悲報】トランプ大統領「キューバは深刻な脅威だ！証拠の兵器写真もある！」　→　解析班「これ通販で売ってる模型だよ」",
-      "description": "続きを読む",
-      "link": "http://blog.esuteru.com/archives/10599227.html",
-      "pubDate": "2026-12-31T10:00:54+09:00",
-      "thumbnail": "https://livedoor.blogimg.jp/hatima/imgs/b/1/b1e4aa64.jpg"
     },
     {
       "siteId": "rocketnews",
@@ -2155,7 +2155,7 @@
       "date": "12/30(水) 21:53",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 281
+      "hourlyPosts": 278
     },
     {
       "rank": 3,
@@ -2166,7 +2166,7 @@
       "date": "12/31(木) 15:30",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 238
+      "hourlyPosts": 239
     },
     {
       "rank": 4,
@@ -2177,7 +2177,7 @@
       "date": "12/31(木) 13:04",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 227
+      "hourlyPosts": 224
     },
     {
       "rank": 5,
@@ -2199,7 +2199,7 @@
       "date": "12/31(木) 17:54",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 184
+      "hourlyPosts": 182
     },
     {
       "rank": 7,
@@ -2276,7 +2276,7 @@
       "date": "12/31(木) 8:04",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 109
+      "hourlyPosts": 108
     },
     {
       "rank": 14,
@@ -2313,28 +2313,6 @@
     },
     {
       "rank": 17,
-      "title": "77歳沢田亜矢子、現在の年金額を“怒りの公表”「この国、年金だけは安い。怒ってるぞ！」",
-      "media": "日刊スポーツ",
-      "link": "https://news.yahoo.co.jp/articles/6dd53f4e1bca2704c4adf55ff9a199e0b60de77a",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-42310005-nksports-000-8-view.jpg?pri=l&w=192&h=192&order=c2r&cx=175&cy=0&cw=1151&ch=1151&exp=10800",
-      "date": "12/31(木) 6:24",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 83
-    },
-    {
-      "rank": 18,
-      "title": "中学までの「バス代1万6000円」を、息子が「1時間の徒歩通学」で“お小遣い”にしてたと発覚！ 夫は「親を騙すなんて」と怒りますが、息子は「どう使おうが自由」と反発…昼食代「500円→350円」で“150円浮かす”のと何が違うのか",
-      "media": "ファイナンシャルフィールド",
-      "link": "https://news.yahoo.co.jp/articles/18a09d70470f19c4bc951770697716b5dfcf9d33",
-      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00010017-ffield-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=37&cy=0&cw=800&ch=800&exp=10800",
-      "date": "12/31(木) 14:20",
-      "hasVideo": false,
-      "isPay": false,
-      "hourlyPosts": 83
-    },
-    {
-      "rank": 19,
       "title": "中国外務省「強烈な不満」 中国車の輸入・販売禁止する法案にトランプ大統領が署名を受け",
       "media": "TBS NEWS DIG Powered by JNN",
       "link": "https://news.yahoo.co.jp/articles/ffad101aabb1fa8299735121f09a40fbaea468e0",
@@ -2343,6 +2321,28 @@
       "hasVideo": false,
       "isPay": false,
       "hourlyPosts": 83
+    },
+    {
+      "rank": 18,
+      "title": "77歳沢田亜矢子、現在の年金額を“怒りの公表”「この国、年金だけは安い。怒ってるぞ！」",
+      "media": "日刊スポーツ",
+      "link": "https://news.yahoo.co.jp/articles/6dd53f4e1bca2704c4adf55ff9a199e0b60de77a",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-42310005-nksports-000-8-view.jpg?pri=l&w=192&h=192&order=c2r&cx=175&cy=0&cw=1151&ch=1151&exp=10800",
+      "date": "12/31(木) 6:24",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 82
+    },
+    {
+      "rank": 19,
+      "title": "中学までの「バス代1万6000円」を、息子が「1時間の徒歩通学」で“お小遣い”にしてたと発覚！ 夫は「親を騙すなんて」と怒りますが、息子は「どう使おうが自由」と反発…昼食代「500円→350円」で“150円浮かす”のと何が違うのか",
+      "media": "ファイナンシャルフィールド",
+      "link": "https://news.yahoo.co.jp/articles/18a09d70470f19c4bc951770697716b5dfcf9d33",
+      "thumbnail": "https://newsatcl-pctr.c.yimg.jp/t/amd-img/20261231-00010017-ffield-000-1-view.jpg?pri=l&w=192&h=192&order=c2r&cx=37&cy=0&cw=800&ch=800&exp=10800",
+      "date": "12/31(木) 14:20",
+      "hasVideo": false,
+      "isPay": false,
+      "hourlyPosts": 81
     },
     {
       "rank": 20,
@@ -2463,7 +2463,7 @@
       "date": "12/31(木) 17:10",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 60
+      "hourlyPosts": 61
     },
     {
       "rank": 31,
@@ -2518,7 +2518,7 @@
       "date": "12/31(木) 10:19",
       "hasVideo": false,
       "isPay": false,
-      "hourlyPosts": 55
+      "hourlyPosts": 54
     },
     {
       "rank": 36,
@@ -2578,16 +2578,16 @@
   ],
   "fetchStatus": {
     "byokan": "FAIL: HTTPError: HTTP Error 403: Forbidden",
-    "rocketnews": "HTTP 200, 56096 bytes, 20 articles",
     "buzzfeed": "HTTP 200, 79537 bytes, 20 articles",
+    "rocketnews": "HTTP 200, 56096 bytes, 20 articles",
     "casabrutus": "HTTP 200, 92541 bytes, 10 articles",
-    "hachima": "HTTP 200, 42129 bytes, 20 articles",
+    "hachima": "HTTP 200, 42122 bytes, 20 articles",
     "artscape": "HTTP 200, 122315 bytes, 10 articles",
     "sumida": "HTTP 200, 99156 bytes, 10 articles",
     "jin": "HTTP 200, 35307 bytes, 20 articles",
-    "brutus": "HTTP 200, 1215185 bytes, 20 articles"
+    "brutus": "HTTP 200, 1215793 bytes, 20 articles"
   },
-  "updatedAt": "2026-12-31T10:30:50.779415+00:00",
+  "updatedAt": "2026-12-31T10:32:35.589651+00:00",
   "sites": [
     {
       "id": "hachima",
